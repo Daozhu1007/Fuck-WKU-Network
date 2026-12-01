@@ -1,0 +1,12 @@
+Observed at 2026-12-01T23:51:59.3100562+08:00 in Steam Settings → Downloads.
+The running Steam main process was the same process as in the initial socket snapshot.
+
+下载地区 = 中国 - 宁波
+限制下载速度 = 关闭（未显示限额数值）
+以 bit/s 的形式显示下载速率 = 关闭
+计划自动更新 = 关闭
+允许在运行游戏时下载 = 关闭
+流式传输时限制下载 = 开启
+
+The Downloads settings category was read without changing any control values.
+The full Downloads pane capture is retained in the gitignored acquisition directory.

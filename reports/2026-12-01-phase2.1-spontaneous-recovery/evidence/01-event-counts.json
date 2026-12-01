@@ -1,0 +1,347 @@
+[
+  {
+    "provider": "EventLog",
+    "id": 6005,
+    "count": 2
+  },
+  {
+    "provider": "EventLog",
+    "id": 6006,
+    "count": 2
+  },
+  {
+    "provider": "EventLog",
+    "id": 6009,
+    "count": 2
+  },
+  {
+    "provider": "EventLog",
+    "id": 6013,
+    "count": 3
+  },
+  {
+    "provider": "Microsoft-Windows-DNS-Client",
+    "id": 1014,
+    "count": 1
+  },
+  {
+    "provider": "Microsoft-Windows-Dhcp-Client",
+    "id": 50036,
+    "count": 4
+  },
+  {
+    "provider": "Microsoft-Windows-Dhcp-Client",
+    "id": 50037,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Dhcp-Client",
+    "id": 50065,
+    "count": 37
+  },
+  {
+    "provider": "Microsoft-Windows-Dhcp-Client",
+    "id": 50067,
+    "count": 37
+  },
+  {
+    "provider": "Microsoft-Windows-Dhcp-Client",
+    "id": 50103,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Dhcp-Client",
+    "id": 50104,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Dhcp-Client",
+    "id": 50105,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Dhcp-Client",
+    "id": 50106,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-Boot",
+    "id": 18,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-Boot",
+    "id": 20,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-Boot",
+    "id": 25,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-Boot",
+    "id": 27,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-Boot",
+    "id": 30,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-Boot",
+    "id": 32,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-Boot",
+    "id": 153,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-Boot",
+    "id": 238,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-General",
+    "id": 11,
+    "count": 9
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-General",
+    "id": 12,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-General",
+    "id": 13,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-General",
+    "id": 16,
+    "count": 8
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-General",
+    "id": 20,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-General",
+    "id": 24,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-General",
+    "id": 25,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-PnP",
+    "id": 219,
+    "count": 22
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "id": 105,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "id": 109,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "id": 125,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "id": 521,
+    "count": 4
+  },
+  {
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "id": 577,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-NCSI",
+    "id": 4042,
+    "count": 6
+  },
+  {
+    "provider": "Microsoft-Windows-NetworkProfile",
+    "id": 4001,
+    "count": 8
+  },
+  {
+    "provider": "Microsoft-Windows-NetworkProfile",
+    "id": 4002,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-NetworkProfile",
+    "id": 4003,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-NetworkProfile",
+    "id": 4004,
+    "count": 25
+  },
+  {
+    "provider": "Microsoft-Windows-NetworkProfile",
+    "id": 10000,
+    "count": 10
+  },
+  {
+    "provider": "Microsoft-Windows-NetworkProfile",
+    "id": 10001,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-NetworkProfile",
+    "id": 20002,
+    "count": 6
+  },
+  {
+    "provider": "Microsoft-Windows-WLAN-AutoConfig",
+    "id": 4000,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-WLAN-AutoConfig",
+    "id": 4001,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-WLAN-AutoConfig",
+    "id": 8000,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-WLAN-AutoConfig",
+    "id": 8001,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-WLAN-AutoConfig",
+    "id": 10001,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-WLAN-AutoConfig",
+    "id": 10002,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-WLAN-AutoConfig",
+    "id": 11000,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-WLAN-AutoConfig",
+    "id": 11001,
+    "count": 2
+  },
+  {
+    "provider": "Microsoft-Windows-WLAN-AutoConfig",
+    "id": 11004,
+    "count": 37
+  },
+  {
+    "provider": "Microsoft-Windows-WLAN-AutoConfig",
+    "id": 11005,
+    "count": 37
+  },
+  {
+    "provider": "Microsoft-Windows-WLAN-AutoConfig",
+    "id": 11010,
+    "count": 37
+  },
+  {
+    "provider": "Microsoft-Windows-WinINet-Config",
+    "id": 5600,
+    "count": 8
+  },
+  {
+    "provider": "Netwtw14",
+    "id": 7002,
+    "count": 2
+  },
+  {
+    "provider": "Netwtw14",
+    "id": 7003,
+    "count": 16
+  },
+  {
+    "provider": "Netwtw14",
+    "id": 7005,
+    "count": 2
+  },
+  {
+    "provider": "Netwtw14",
+    "id": 7006,
+    "count": 2
+  },
+  {
+    "provider": "Netwtw14",
+    "id": 7010,
+    "count": 2
+  },
+  {
+    "provider": "Netwtw14",
+    "id": 7017,
+    "count": 2
+  },
+  {
+    "provider": "Netwtw14",
+    "id": 7021,
+    "count": 38
+  },
+  {
+    "provider": "Netwtw14",
+    "id": 7027,
+    "count": 2
+  },
+  {
+    "provider": "Netwtw14",
+    "id": 7029,
+    "count": 2
+  },
+  {
+    "provider": "Netwtw14",
+    "id": 7036,
+    "count": 2
+  },
+  {
+    "provider": "Service Control Manager",
+    "id": 7011,
+    "count": 2
+  },
+  {
+    "provider": "Service Control Manager",
+    "id": 7023,
+    "count": 2
+  },
+  {
+    "provider": "Service Control Manager",
+    "id": 7026,
+    "count": 2
+  },
+  {
+    "provider": "Service Control Manager",
+    "id": 7040,
+    "count": 12
+  },
+  {
+    "provider": "Service Control Manager",
+    "id": 7043,
+    "count": 2
+  }
+]

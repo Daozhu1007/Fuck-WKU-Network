@@ -1,0 +1,82 @@
+{
+  "from": "2026-12-01T12:00:00.0000000",
+  "to": "2026-12-01T23:40:38.2092874+08:00",
+  "channels": [
+    {
+      "Log": "Microsoft-Windows-WLAN-AutoConfig/Operational",
+      "IsEnabled": true,
+      "RecordCount": 1565,
+      "Matches": 119,
+      "Result": "ok"
+    },
+    {
+      "Log": "Microsoft-Windows-NetworkProfile/Operational",
+      "IsEnabled": true,
+      "RecordCount": 2229,
+      "Matches": 55,
+      "Result": "ok"
+    },
+    {
+      "Log": "Microsoft-Windows-NCSI/Operational",
+      "IsEnabled": true,
+      "RecordCount": 2498,
+      "Matches": 6,
+      "Result": "ok"
+    },
+    {
+      "Log": "Microsoft-Windows-DNS-Client/Operational",
+      "IsEnabled": false,
+      "RecordCount": null,
+      "Matches": 0,
+      "Result": "NoMatchingEventsFound,Microsoft.PowerShell.Commands.GetWinEventCommand"
+    },
+    {
+      "Log": "Microsoft-Windows-Dhcp-Client/Operational",
+      "IsEnabled": false,
+      "RecordCount": null,
+      "Matches": 0,
+      "Result": "NoMatchingEventsFound,Microsoft.PowerShell.Commands.GetWinEventCommand"
+    },
+    {
+      "Log": "Microsoft-Windows-Dhcp-Client/Admin",
+      "IsEnabled": true,
+      "RecordCount": 2381,
+      "Matches": 74,
+      "Result": "ok"
+    },
+    {
+      "Log": "Microsoft-Windows-NDIS/Operational",
+      "IsEnabled": false,
+      "RecordCount": null,
+      "Matches": 0,
+      "Result": "NoMatchingEventsFound,Microsoft.PowerShell.Commands.GetWinEventCommand"
+    },
+    {
+      "Log": "Microsoft-Windows-NetworkConnectivityStatusIndicator/Operational",
+      "IsEnabled": null,
+      "RecordCount": null,
+      "Matches": 0,
+      "Result": "NoMatchingLogsFound,Microsoft.PowerShell.Commands.GetWinEventCommand"
+    },
+    {
+      "Log": "Microsoft-Windows-WinHttpAutoProxySvc/Operational",
+      "IsEnabled": null,
+      "RecordCount": null,
+      "Matches": 0,
+      "Result": "NoMatchingLogsFound,Microsoft.PowerShell.Commands.GetWinEventCommand"
+    },
+    {
+      "Log": "Microsoft-Windows-WinINet-Config/ProxyConfigChanged",
+      "IsEnabled": true,
+      "RecordCount": 1604,
+      "Matches": 8,
+      "Result": "ok"
+    }
+  ],
+  "system_matches": 199,
+  "follow_up": {
+    "from": "2026-12-01T23:40:38.2092874+08:00",
+    "to": "2026-12-01T23:53:12.3791876+08:00",
+    "matches_in_selected_channels_and_system_providers": 0
+  }
+}

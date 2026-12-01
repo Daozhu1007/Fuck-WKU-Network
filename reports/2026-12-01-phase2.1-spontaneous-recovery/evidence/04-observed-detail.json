@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-01T23:49:26.7752319+08:00",
+  "url": "https://store.steampowered.com/app/{{EVENING_APP}}/{{DETAIL_SLUG}}/",
+  "curl_process_exit": 28,
+  "result": {
+    "peer": "",
+    "dns_s": 0.017633,
+    "tcp_s": 0.0,
+    "tls_s": 0.0,
+    "ttfb_s": 12.01417,
+    "total_s": 12.014174,
+    "http": 0,
+    "tls_verify_result": 0,
+    "bytes": 0,
+    "speed_Bps": 0,
+    "curl_exit": 28,
+    "content_type": ""
+  }
+}

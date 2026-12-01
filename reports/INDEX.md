@@ -5,6 +5,7 @@
 | 2026-12-01 | Steam 商店错误页 + 下载长时间 0% | 已完成（Phase 0，含勘误） | [report.md](2026-12-01-steam-connectivity/report.md) | [evidence/](2026-12-01-steam-connectivity/evidence/) | [scripts/](2026-12-01-steam-connectivity/scripts/) |
 | 2026-12-01 | Phase 1 受控实验 | 已完成，结论按审查修订 | [report.md](2026-12-01-phase1-controlled-experiments/report.md) · [勘误](2026-12-01-phase1-controlled-experiments/ERRATUM-phase0.md) | [evidence/](2026-12-01-phase1-controlled-experiments/evidence/) | [scripts/](2026-12-01-phase1-controlled-experiments/scripts/) |
 | 2026-12-01 | Phase 2 跨网络、跨设备与 NDIS 对照 | 探针已准备，现场配对待执行 | [report.md](2026-12-01-phase2-ab/report.md) | [evidence/](2026-12-01-phase2-ab/evidence/) | [scripts/](2026-12-01-phase2-ab/scripts/) |
+| 2026-12-01 | Phase 2.1 自然恢复现场 | 已取证，商店部分恢复，视频仍待验证 | [report.md](2026-12-01-phase2.1-spontaneous-recovery/report.md) | [evidence/](2026-12-01-phase2.1-spontaneous-recovery/evidence/) | [复用 Phase 2 探针](2026-12-01-phase2-ab/scripts/s09_remote_probe.ps1) |
 
 ---
 
@@ -64,3 +65,7 @@
 ## 2026-12-01 — Phase 2 受控 A/B
 
 已修订 Phase 1 的发送重传、并发吞吐和 SNI 矩阵结论，明确 DNS、MTU、WFP 与近端 SYN 代答的判断边界，并核查 Steam `Rate=30000`。当前准备了固定目标探针和配对步骤，现场实验待热点、独立设备、`WKU` 接入或解绑授权。 [报告与协作步骤](2026-12-01-phase2-ab/report.md) · [探针](2026-12-01-phase2-ab/scripts/s09_remote_probe.ps1)
+
+## 2026-12-01 — Phase 2.1 自然恢复现场
+
+晚间仍接入 `WKU-VPN`，同一校园解析器返回新商店地址，Steam WebHelper 已与之建立连接。旧商店地址固定复测两次超时。图片样本可达，视频仍未证实恢复，内容 CDN 日志确认晚间游戏下载有字节进展。Steam 下载速度限额关闭。本轮记录到下午 Windows 启动及晚间新 Steam 会话，恢复原因仍待验证。 [报告](2026-12-01-phase2.1-spontaneous-recovery/report.md) · [证据](2026-12-01-phase2.1-spontaneous-recovery/evidence/) · [脱敏记录](2026-12-01-phase2.1-spontaneous-recovery/REDACTION.md)

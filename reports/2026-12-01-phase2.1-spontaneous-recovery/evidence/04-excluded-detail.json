@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-01T23:47:20.4368386+08:00",
+  "origin": "store.steampowered.com",
+  "reason": "The CEF entry used to select the path came from a previous log rotation dated in 2025.",
+  "curl_process_exit": 28,
+  "result": {
+    "peer": "23.63.226.116",
+    "dns_s": 0.027705,
+    "tcp_s": 0.221625,
+    "tls_s": 0.848325,
+    "ttfb_s": 0.0,
+    "total_s": 20.009919,
+    "http": 0,
+    "tls_verify_result": 0,
+    "bytes": 0,
+    "speed_Bps": 0,
+    "curl_exit": 28,
+    "content_type": ""
+  }
+}

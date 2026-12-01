@@ -1,0 +1,23 @@
+{
+  "captured": "2026-12-01T23:53:12.2298+08:00",
+  "relevantLogs": [
+    {
+      "name": "remote_connections.txt",
+      "last_write": "2026-12-01T13:06:45.9569998+08:00",
+      "late_evening_lines": 5
+    },
+    {
+      "name": "streaming_log.txt",
+      "last_write": "2026-11-27T02:40:07.2239631+08:00",
+      "late_evening_lines": 0
+    }
+  ],
+  "streamingProcesses": [],
+  "late_evening_remote_connections_events": [
+    "[2026-12-01 23:35:24] Client version: 1794536281",
+    "[2026-12-01 23:35:24] Loaded client id: {{CLIENT_ID}}",
+    "[2026-12-01 23:35:24] Listening for IPv4/IPv6 broadcast on: 27036",
+    "[2026-12-01 23:35:24] Listening for connections on: 0.0.0.0:27036",
+    "[2026-12-01 23:35:24] SoftAP: CRemoteClientSoftAP settings updated, enabled = 0, hotspot = 0, ssid = \"\""
+  ]
+}

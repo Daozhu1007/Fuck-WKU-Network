@@ -1,0 +1,54 @@
+{
+  "captured": "2026-12-01T23:41:45.9727081+08:00",
+  "vdf": [
+    {
+      "file": "config.vdf",
+      "hits": 0,
+      "fields": []
+    },
+    {
+      "file": "localconfig.vdf",
+      "hits": 0,
+      "fields": []
+    },
+    {
+      "file": "localconfig.vdf",
+      "hits": 0,
+      "fields": []
+    },
+    {
+      "file": "localconfig.vdf",
+      "hits": 0,
+      "fields": []
+    },
+    {
+      "file": "localconfig.vdf",
+      "hits": 0,
+      "fields": []
+    },
+    {
+      "file": "sharedconfig.vdf",
+      "hits": 0,
+      "fields": []
+    },
+    {
+      "file": "sharedconfig.vdf",
+      "hits": 0,
+      "fields": []
+    },
+    {
+      "file": "sharedconfig.vdf",
+      "hits": 0,
+      "fields": []
+    },
+    {
+      "file": "sharedconfig.vdf",
+      "hits": 0,
+      "fields": []
+    }
+  ],
+  "steamRegistry": {
+    "Name": "Rate",
+    "Value": "30000"
+  }
+}

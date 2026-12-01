@@ -10,6 +10,7 @@ WKU 校园网路径质量的公开诊断归档。
 |---|---|---|---|
 | 2026-12-01 | Steam 商店错误页、下载长时间 0% | `WKU-VPN` 上不同目标的建连和吞吐差异明显。故障机制、位置与本机过滤驱动的影响仍待对照 | [Phase 1 修订报告](reports/2026-12-01-phase1-controlled-experiments/report.md) |
 | 2026-12-01 | 跨网络、跨设备与 NDIS 对照 | 已完成审查修订、Steam 参数核查和固定目标探针。现场配对待条件齐备 | [Phase 2 报告与步骤](reports/2026-12-01-phase2-ab/report.md) |
+| 2026-12-01 | 自然恢复现场 | 商店使用了新对端，旧节点仍超时。静态图片可达，视频待核实，游戏下载日志已有内容传输 | [Phase 2.1 取证报告](reports/2026-12-01-phase2.1-spontaneous-recovery/report.md) |
 
 完整索引见 [reports/INDEX.md](reports/INDEX.md)。
 

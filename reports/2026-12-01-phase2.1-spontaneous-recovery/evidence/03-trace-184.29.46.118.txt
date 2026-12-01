@@ -1,0 +1,21 @@
+2026-12-01T23:43:24.8461700+08:00
+
+Tracing route to 184.29.46.118 over a maximum of 14 hops
+
+  1     2 ms     2 ms     1 ms  {{LAN_HOP_1}}
+  2     3 ms     3 ms     4 ms  {{LAN_HOP_2}}
+  3    15 ms     4 ms     4 ms  {{CAMPUS_DNS}}
+  4     5 ms     4 ms    10 ms  60.12.37.193
+  5     5 ms     *        *     60.12.61.189
+  6     *        7 ms     *     221.12.74.89
+  7     *        *        *     Request timed out.
+  8     *        *        *     Request timed out.
+  9     *       13 ms    13 ms  219.158.113.114
+ 10    14 ms    13 ms    12 ms  219.158.113.137
+ 11   211 ms   211 ms     *     219.158.6.90
+ 12   206 ms   206 ms     *     38.142.245.9
+ 13   185 ms   179 ms     *     38.88.224.178
+ 14   162 ms   171 ms   165 ms  111.87.3.229
+
+Trace complete.
+2026-12-01T23:43:39.4901300+08:00

@@ -1,0 +1,64 @@
+[
+  {
+    "captured": "2026-12-01T23:43:25.0370875+08:00",
+    "appid": "960170",
+    "updated": "2026-12-01T23:39:17.5911066+08:00",
+    "staging_present": true,
+    "fields": {
+      "appid": "960170",
+      "StateFlags": "1030",
+      "LastUpdated": "1785583594",
+      "SizeOnDisk": "94162166036",
+      "UpdateResult": "4",
+      "BytesToDownload": "15672752048",
+      "BytesDownloaded": "605026672",
+      "BytesToStage": "36799121819",
+      "BytesStaged": "21191682447",
+      "ScheduledAutoUpdate": "0"
+    }
+  },
+  {
+    "captured": "2026-12-01T23:43:25.0466155+08:00",
+    "appid": "{{EVENING_APP}}",
+    "updated": "2026-12-01T23:39:41.6760646+08:00",
+    "staging_present": true,
+    "fields": {
+      "appid": "{{EVENING_APP}}",
+      "StateFlags": "1026",
+      "LastUpdated": "0",
+      "SizeOnDisk": "0",
+      "UpdateResult": "0",
+      "BytesToDownload": "4190508624",
+      "BytesDownloaded": "0",
+      "BytesToStage": "4992118662",
+      "BytesStaged": "0",
+      "ScheduledAutoUpdate": "0"
+    }
+  },
+  {
+    "captured": "2026-12-01T23:51:54.7888428+08:00",
+    "updated": "2026-12-01T23:39:17.5911066+08:00",
+    "fields": {
+      "appid": "960170",
+      "StateFlags": "1030",
+      "UpdateResult": "4",
+      "BytesToDownload": "15672752048",
+      "BytesDownloaded": "605026672",
+      "BytesToStage": "36799121819",
+      "BytesStaged": "21191682447"
+    }
+  },
+  {
+    "captured": "2026-12-01T23:51:54.8370134+08:00",
+    "updated": "2026-12-01T23:39:41.6760646+08:00",
+    "fields": {
+      "appid": "{{EVENING_APP}}",
+      "StateFlags": "1026",
+      "UpdateResult": "0",
+      "BytesToDownload": "4190508624",
+      "BytesDownloaded": "0",
+      "BytesToStage": "4992118662",
+      "BytesStaged": "0"
+    }
+  }
+]

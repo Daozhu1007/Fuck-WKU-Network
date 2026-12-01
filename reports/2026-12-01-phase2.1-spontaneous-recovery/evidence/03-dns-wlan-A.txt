@@ -1,0 +1,55 @@
+2026-12-01T23:42:32.4146477+08:00
+=== store.steampowered.com A / WLAN resolver ===
+Non-authoritative answer:
+
+Server:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+Name:    store.steampowered.com
+Address:  23.63.226.116
+
+=== store.akamai.steamstatic.com A / WLAN resolver ===
+Non-authoritative answer:
+
+Server:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+Name:    store.akamai.steamstatic.com
+Addresses:  23.220.68.156
+	  23.220.68.165
+	  23.220.68.145
+	  23.220.68.144
+	  23.220.68.173
+	  23.220.68.152
+
+=== cdn.akamai.steamstatic.com A / WLAN resolver ===
+Non-authoritative answer:
+
+Server:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+Name:    cdn.akamai.steamstatic.com
+Addresses:  23.220.68.145
+	  23.220.68.157
+
+=== shared.fastly.steamstatic.com A / WLAN resolver ===
+Non-authoritative answer:
+
+Server:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+Name:    shared.valve.map.fastly.net
+Address:  146.75.123.52
+Aliases:  shared.fastly.steamstatic.com
+
+=== video.fastly.steamstatic.com A / WLAN resolver ===
+Non-authoritative answer:
+
+Server:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+Name:    shared.valve.map.fastly.net
+Address:  146.75.123.52
+Aliases:  video.fastly.steamstatic.com
+
+2026-12-01T23:42:34.2644440+08:00

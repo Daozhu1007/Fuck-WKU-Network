@@ -1,0 +1,123 @@
+{
+  "captured_at": "2026-12-01T23:39:42.0754170+08:00",
+  "first_socket_snapshot_start": "2026-12-01T23:39:41.7979624+08:00",
+  "last_boot": "2026-12-01T15:09:30.5000000+08:00",
+  "profiles": [
+    {
+      "Name": "WKU-VPN 10",
+      "InterfaceAlias": "WLAN",
+      "InterfaceIndex": 14,
+      "NetworkCategory": 0,
+      "IPv4Connectivity": 4,
+      "IPv6Connectivity": 1
+    }
+  ],
+  "wlan_netsh_excerpt": [
+    "There is 1 interface on the system:",
+    "Name                   : WLAN",
+    "Description            : Intel(R) Wi-Fi 6E AX211 160MHz",
+    "Interface type         : Primary",
+    "State                  : connected",
+    "SSID                   : WKU-VPN",
+    "Band                   : 5 GHz",
+    "Channel                : 36",
+    "Connected Akm-cipher   : [ akm = 00-0f-ac:02, cipher =  00-0f-ac:04 ]",
+    "Network type           : Infrastructure",
+    "Radio type             : 802.11ac",
+    "Authentication         : WPA2-Personal",
+    "Cipher                 : CCMP",
+    "Connection mode        : Auto Connect",
+    "Receive rate (Mbps)    : 400",
+    "Transmit rate (Mbps)   : 360",
+    "Signal                 : 99%",
+    "Rssi                   : -25",
+    "Profile                : WKU-VPN",
+    "QoS MSCS Configured         : 0",
+    "QoS Map Configured          : 0",
+    "QoS Map Allowed by Policy   : 0"
+  ],
+  "wlan_bssid": "{{AP_BSSID}}",
+  "wlan_mac": "{{WLAN_MAC}}",
+  "wlan_driver_version": "23.120.0.3",
+  "wlan_ipv4": "{{CLIENT_IP}}",
+  "wlan_ipv4_prefix_length": 16,
+  "wlan_ipv6_address_count": 0,
+  "wlan_ipv4_resolver": "{{CAMPUS_DNS}}",
+  "default_routes": [
+    {
+      "InterfaceAlias": "WLAN",
+      "DestinationPrefix": "0.0.0.0/0",
+      "NextHop": "{{GW}}",
+      "RouteMetric": 0
+    }
+  ],
+  "wlan_dhcp": [
+    {
+      "DHCPEnabled": true,
+      "DHCPLeaseObtained": "2026-12-01T23:36:50+08:00",
+      "DHCPLeaseExpires": "2026-12-06T23:36:50+08:00"
+    }
+  ],
+  "active_interfaces": [
+    "WAN Miniport (IP)",
+    "Intel(R) Wi-Fi 6E AX211 160MHz",
+    "Hyper-V Virtual Ethernet Adapter",
+    "Hyper-V Virtual Switch Extension Adapter",
+    "WAN Miniport (Network Monitor)",
+    "WAN Miniport (IPv6)"
+  ],
+  "leigod_wlan_binding": {
+    "Name": "WLAN",
+    "DisplayName": "Leigod Network Technology LightWeight Filter",
+    "ComponentID": "nt_nnndisfilter",
+    "Enabled": true
+  },
+  "system_drivers_selected": [
+    {
+      "Name": "nnndisfilter",
+      "State": "Running",
+      "StartMode": "System"
+    },
+    {
+      "Name": "wintun",
+      "State": "Stopped",
+      "StartMode": "Manual"
+    }
+  ],
+  "wininet": {
+    "ProxyEnable": 0,
+    "stored_proxy": "{{LOOPBACK_PROXY}}",
+    "AutoConfigURL": null,
+    "default_connection_flags": 1
+  },
+  "winhttp": [
+    "Current WinHTTP proxy settings:",
+    "Direct access (no proxy server)."
+  ],
+  "winhttp_advanced_selected": [
+    "\"ProxyIsEnabled\":\tfalse,",
+    "\"AutoConfigIsEnabled\":\tfalse,",
+    "\"AutoDetect\":\tfalse,"
+  ],
+  "proxy_env_present": [],
+  "proxy_tun_process_names_selected": [
+    "clash-verge-service"
+  ],
+  "windows_vpn_profiles_count": 0,
+  "active_hosts_entries": 0,
+  "effective_nrpt_rules": 0,
+  "pre_probe_dns_cache_csv_bytes": 0,
+  "steam_main_process_started": "2026-12-01T23:35:17+08:00",
+  "steam_webhelper_earliest_start": "2026-12-01T23:35:18+08:00",
+  "baseline_compare": {
+    "timestamp": "2026-12-01T23:45:37.6921597+08:00",
+    "phase1_same_bssid": true,
+    "phase1_same_mac": true,
+    "phase1_same_gateway": true,
+    "phase1_same_client_ipv4": true,
+    "phase1_same_resolver": true,
+    "phase0_same_client_ipv4": true,
+    "phase0_same_resolver": true,
+    "phase0_same_gateway": true
+  }
+}

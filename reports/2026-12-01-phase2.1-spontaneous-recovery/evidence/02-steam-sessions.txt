@@ -1,0 +1,31 @@
+=== bootstrap_log.txt (selected) ===
+[2026-12-01 13:06:26] Startup - updater built Nov 12 2026 18:00:27
+[2026-12-01 13:06:26] Startup - Steam Client launched with: "{{STEAM_ROOT}}\Steam.exe"
+[2026-12-01 13:07:24] Download skipped: /client/steam_client_win64 version 1794536281, installed version 1794536281, existing pending version 0
+[2026-12-01 23:35:17] Startup - updater built Nov 12 2026 18:00:27
+[2026-12-01 23:35:17] Startup - Steam Client launched with: "{{STEAM_ROOT}}\Steam.exe"
+[2026-12-01 23:37:20] Download skipped: /steam_client_win64 version 1794536281, installed version 1794536281, existing pending version 0
+
+=== connection_log.txt (selected) ===
+[2026-12-01 13:06:28] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2026-12-01 13:06:45] [Logging On, 4, 7] {{STEAM_ACCOUNT}} RecvMsgClientLogOnResponse() : {{STEAM_ACCOUNT}} 'OK'
+[2026-12-01 23:35:19] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2026-12-01 23:35:24] [Logging On, 4, 2] {{STEAM_ACCOUNT}} RecvMsgClientLogOnResponse() : {{STEAM_ACCOUNT}} 'OK'
+
+=== webhelper.txt (selected) ===
+[2026-12-01 23:35:30] SteamBrowser-'{{CEF_VIEW_TITLE}}': STARTUP LoadStart t=12.760 +1645.9ms from create
+[2026-12-01 23:35:40] SteamBrowser-'{{CEF_VIEW_TITLE}}': STARTUP LoadEnd t=22.629 +11514.2ms from create
+[2026-12-01 23:35:47] SteamBrowser-'{{CEF_VIEW_TITLE}}': STARTUP LoadStart t=29.516 +18402.2ms from create
+[2026-12-01 23:35:53] SteamBrowser-'{{CEF_VIEW_TITLE}}': STARTUP LoadEnd t=35.748 +24634.1ms from create
+[2026-12-01 23:38:55] SteamBrowser-'{{CEF_VIEW_TITLE}}': STARTUP LoadStart t=218.031 +206916.6ms from create
+[2026-12-01 23:38:57] SteamBrowser-'{{CEF_VIEW_TITLE}}': STARTUP LoadEnd t=219.283 +208168.7ms from create
+[2026-12-01 23:39:33] SteamBrowser-'{{CEF_VIEW_TITLE}}': STARTUP LoadStart t=256.047 +244932.8ms from create
+[2026-12-01 23:39:34] SteamBrowser-'{{CEF_VIEW_TITLE}}': STARTUP LoadEnd t=256.057 +244942.4ms from create
+
+=== webhelper_js.txt (selected) ===
+[2026-12-01 23:35:31] SteamBrowser-'{{CEF_VIEW_TITLE}}': INFO: https://store.steampowered.com/:501: Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://store.cdn.queniuqe.com/public/shared/fonts/MotivaSans-Bold.ttf?{{QUERY}}
+[2026-12-01 23:35:31] SteamBrowser-'{{CEF_VIEW_TITLE}}': INFO: https://store.steampowered.com/:501: Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://store.cdn.queniuqe.com/public/shared/fonts/MotivaSans-Medium.ttf?{{QUERY}}
+[2026-12-01 23:35:31] SteamBrowser-'{{CEF_VIEW_TITLE}}': INFO: https://store.steampowered.com/:501: Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://store.cdn.queniuqe.com/public/shared/fonts/MotivaSans-Regular.ttf?{{QUERY}}
+[2026-12-01 23:35:33] SteamBrowser-'{{CEF_VIEW_TITLE}}': INFO: https://store.cdn.queniuqe.com/public/shared/javascript/jquery-1.8.3.min.js?{{QUERY}} Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://store.cdn.queniuqe.com/public/shared/fonts/MotivaSans-Light.ttf?{{QUERY}}
+[2026-12-01 23:35:34] SteamBrowser-'{{CEF_VIEW_TITLE}}': INFO: https://store.cdn.queniuqe.com/public/javascript/applications/store/main.js?{{QUERY}} Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://store.cdn.queniuqe.com/public/shared/fonts/MotivaSans-RegularItalic.ttf?{{QUERY}}
+[2026-12-01 23:35:35] MessageDisplay-'store.stea': INFO: https://store.steampowered.com/marketingmessages/list/?{{QUERY}} Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://store.cdn.queniuqe.com/public/shared/fonts/MotivaSans-Regular.ttf?{{QUERY}}

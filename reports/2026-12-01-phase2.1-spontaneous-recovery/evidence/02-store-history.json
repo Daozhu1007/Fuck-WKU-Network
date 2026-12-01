@@ -1,0 +1,35 @@
+{
+  "captured": "2026-12-01T23:48:31.042461+08:00",
+  "window_start": "2026-12-01T23:20:00+08:00",
+  "exists": true,
+  "store_visits": [
+    {
+      "time": "2026-12-01T23:35:29.935718+08:00",
+      "path": "/marketingmessages/list/"
+    },
+    {
+      "time": "2026-12-01T23:35:30.875990+08:00",
+      "path": "/"
+    },
+    {
+      "time": "2026-12-01T23:35:47.632293+08:00",
+      "path": "/app/{{EVENING_APP}}/{{DETAIL_SLUG}}"
+    },
+    {
+      "time": "2026-12-01T23:35:48.294019+08:00",
+      "path": "/app/{{EVENING_APP}}/{{DETAIL_SLUG}}"
+    },
+    {
+      "time": "2026-12-01T23:35:48.475913+08:00",
+      "path": "/app/{{EVENING_APP}}/{{DETAIL_SLUG}}/"
+    },
+    {
+      "time": "2026-12-01T23:38:56.146355+08:00",
+      "path": "/app/{{EVENING_APP}}/{{DETAIL_SLUG}}/"
+    },
+    {
+      "time": "2026-12-01T23:38:56.146355+08:00",
+      "path": "/app/{{EVENING_APP}}/{{DETAIL_SLUG}}/"
+    }
+  ]
+}
