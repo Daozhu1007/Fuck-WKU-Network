@@ -3,7 +3,8 @@
 | 日期 | 专项 | 状态 | 报告 | 证据 | 脚本 |
 |---|---|---|---|---|---|
 | 2026-12-01 | Steam 商店错误页 + 下载长时间 0% | 已完成（Phase 0，含勘误） | [report.md](2026-12-01-steam-connectivity/report.md) | [evidence/](2026-12-01-steam-connectivity/evidence/) | [scripts/](2026-12-01-steam-connectivity/scripts/) |
-| 2026-12-01 | Phase 1：根因证伪与受控实验 | 已完成 | [report.md](2026-12-01-phase1-controlled-experiments/report.md) · [勘误](2026-12-01-phase1-controlled-experiments/ERRATUM-phase0.md) | [evidence/](2026-12-01-phase1-controlled-experiments/evidence/) | [scripts/](2026-12-01-phase1-controlled-experiments/scripts/) |
+| 2026-12-01 | Phase 1 受控实验 | 已完成，结论按审查修订 | [report.md](2026-12-01-phase1-controlled-experiments/report.md) · [勘误](2026-12-01-phase1-controlled-experiments/ERRATUM-phase0.md) | [evidence/](2026-12-01-phase1-controlled-experiments/evidence/) | [scripts/](2026-12-01-phase1-controlled-experiments/scripts/) |
+| 2026-12-01 | Phase 2 跨网络、跨设备与 NDIS 对照 | 探针已准备，现场配对待执行 | [report.md](2026-12-01-phase2-ab/report.md) | [evidence/](2026-12-01-phase2-ab/evidence/) | [scripts/](2026-12-01-phase2-ab/scripts/) |
 
 ---
 
@@ -21,10 +22,10 @@
 **结论**：
 
 1. `WKU-VPN` 是 Wi-Fi SSID，系统中不存在任何 VPN 适配器或隧道。
-2. 商店失败是到 Akamai 边缘的 SYN 丢失（约 20%）叠加建连后 ~16 KB/s 的吞吐塌陷；`-21` 只是 CEF 的症状码。
-3. 下载未卡死，而是持续 ~0.9 Mbps；Steam 国内合作 CDN 单节点仅 0.3–0.5 Mbps。
-4. 同一网卡、同一时刻到清华/中科大镜像 1.1–3.0 MB/s、到 Cachefly 1.1–2.3 MB/s，排除本机 TCP 栈、DNS、MTU、代理与安全软件。
-5. 校园出口按目的地址做策略路由，故障集中在「联通 → Cogent → 日本 NTT」这条通往 Akamai 的路径上。
+2. 部分商店请求超时，已建连请求也曾只收到少量正文。`-21` 是 CEF 记录的症状码，分组丢包率未知。
+3. Steam 日志记录约 0.9 Mbps，国内合作 CDN 单节点测得 0.3–0.5 Mbps。
+4. 清华/中科大镜像为 1.1–3.0 MB/s，Cachefly 为 1.1–2.3 MB/s。结果支持目标之间有差异。
+5. ICMP 路径给出了不同上游的线索，故障位置仍未知。 [Phase 0 勘误](2026-12-01-phase1-controlled-experiments/ERRATUM-phase0.md)
 
 **未决**：校园侧 QoS 与上游互联拥塞的区分、`184.29.46.118` 偶发 9–14 ms 握手（疑似近端 SYN 代答）、雷神残留下载过滤驱动的 A/B 影响——均需管理员权限或在另一条出口复测。
 
@@ -32,16 +33,16 @@
 
 ---
 
-## 2026-12-01 — Phase 1：根因证伪与受控实验
+## 2026-12-01 — Phase 1 受控实验
 
 **背景**：Phase 0 通过现场取证审查，但根因判定未通过。本轮先以独立勘误文件处理 Phase 0 的证据问题（18 次请求的成败判定、20%/80% 的不可比、0.2% 进度算错、归档缺失 46 分钟记录、CDN 矩阵混用响应、6 连接实验无脚本、WSL2 的排除边界、MTU 判据、traceroute 越界、UDP 探针无效、脚本不可运行等 16 项），再以受控实验重新定位。
 
 **方法**：
 
-- **同一 IP × 端口 × SNI 的受控矩阵**：`184.29.46.118` 的 443/80/8443，`--resolve` 强制 SNI 到 4 个候选边缘，2 轮。
-- **建连时延分档**替代成功率：8 轮交错 × 10 目标（6 s 阈值）+ 12 次 25 s 长阈值，区分"未在 6 s 内建立"与"SYN 丢失"。
+- 对 `.118` 的 443/80/8443 测建连时延，对两个域名与四个固定地址测两轮 HTTPS。
+- 使用 6 s 和 25 s 两种建连窗口记录时延及超时。
 - **并发-吞吐标定**：keep-alive、固定对象数，C=1/2/4，配合 Cachefly 对照。
-- **TCP 重传计数**：在固定传输前后读取系统计数器，作为丢包的独立测量。
+- 传输前后读取 Windows 的系统级 IPv4 TCP 发送与重传计数。
 - **第二协议栈**：同一终端 WSL2（Linux 6.6）跑同一组探针。
 - **其它 Akamai 客户对照**：IBM / Microsoft / Apple / NVIDIA 与 Steam 同分钟对比。
 - **下载审计**：从 `content_log.txt` 补齐 98 行速率序列，与 `appmanifest` 字节数交叉核对。
@@ -49,13 +50,17 @@
 
 **结论**：
 
-1. 同一分钟、同一网卡：Cachefly 3.5 MB/s、清华 2.8 MB/s、Apple/NVIDIA 中国节点 2.7–3.8 MB/s，而 Steam 内容节点 25–100 KB/s、`184.29.46.118` ≤21 KB/s 且频繁不可达 —— 相差 100 倍以上。
-2. `184.29.46.118` 的丢包跟 **IP** 走，不跟端口走（80 端口同样丢 SYN）、不跟 SNI 走（换 SNI 照样超时）；同 `/24` 的 `.119/.120` 与 `23.57.64.115` 全程稳定。
-3. `store.steampowered.com` 在 `23.57.64.115` 上能完整加载（1.03 MB / 9.8 s，200 OK），在 `.118`/`.37` 上完全不可用 —— 问题是"被调度到坏边缘"，不是商店本身不可达。
-4. Windows 与 WSL2 的数字几乎逐条一致（含 1.2 s / 3.3 s 的细粒度事件），排除 Windows 栈、Schannel、Steam 客户端与用户态拦截；NDIS 过滤驱动仍待解绑 A/B。
-5. 吞吐塌陷期间 TCP 重传率 0–0.16%，低于丢包驱动所需量级，"速率被限制"强于"普通拥塞"。
-6. 下载 98.5 分钟写入 605 MB（3.86%），均值 0.923 Mbps，14:46:59 被 Steam 挂起；Phase 0 的 0.2% 应为 1.98%（46 分钟口径）。
+1. 同一终端的测量样本中，Cachefly 约 3.5 MB/s、清华约 2.8 MB/s、Apple/NVIDIA 中国节点 2.7–3.8 MB/s，Steam 静态资源样本为 25–100 KB/s。商店地址 `184.29.46.118` 多次超时。
+2. `184.29.46.118` 在 80 和 443 上有长延迟，8443 未在时限内建立。`.119/.120` 和 `23.57.64.115` 的建连样本更集中。
+3. 商店域名在 `.115` 完成 200 响应，在 `.118`/`.37` 两轮均超时。CDN 域名在 `.118` 有一次完整的 403，历史矩阵使用了 `-k`。
+4. Windows 与 WSL2 复现相近症状，两者共享宿主网络和物理网卡。WFP、NDIS 及其它本机因素仍待对照。
+5. 聚合吞吐在并发 1→4 时为 73.0→100.2 KB/s。下行丢包、普通拥塞与主动流量管理仍待区分。
+6. 98.5 分钟的日志速率均值为 0.923 Mbps，清单记录 605 MB（3.86%），14:46:59 记录 `Suspended`。按 Phase 0 的 46 分钟口径估算为 1.98%。
 
-**未决**：限速发生在校园出口、运营商互联还是 Steam/其 CDN 侧——需第二网络视角（手机热点/家宽）或管理员抓包；雷神 LWF 的 A/B；Phase 0 记录的 9–14 ms 握手（本轮 28 次建连未复现）。
+**未决**：故障路径与机制、雷神 LWF 的影响、Phase 0 短时握手的 SYN-ACK 来源。Phase 1 的 28 次样本未复现短时握手。 [Phase 2 审查](2026-12-01-phase2-ab/report.md#phase-1-审查)
 
 **归档**：[报告](2026-12-01-phase1-controlled-experiments/report.md) · [勘误](2026-12-01-phase1-controlled-experiments/ERRATUM-phase0.md) · [证据](2026-12-01-phase1-controlled-experiments/evidence/) · [脚本](2026-12-01-phase1-controlled-experiments/scripts/) · [脱敏记录](2026-12-01-phase1-controlled-experiments/REDACTION.md)
+
+## 2026-12-01 — Phase 2 受控 A/B
+
+已修订 Phase 1 的发送重传、并发吞吐和 SNI 矩阵结论，明确 DNS、MTU、WFP 与近端 SYN 代答的判断边界，并核查 Steam `Rate=30000`。当前准备了固定目标探针和配对步骤，现场实验待热点、独立设备、`WKU` 接入或解绑授权。 [报告与协作步骤](2026-12-01-phase2-ab/report.md) · [探针](2026-12-01-phase2-ab/scripts/s09_remote_probe.ps1)

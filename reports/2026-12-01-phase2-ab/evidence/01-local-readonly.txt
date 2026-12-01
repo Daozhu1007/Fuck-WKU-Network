@@ -1,0 +1,32 @@
+2026-12-01 Asia/Shanghai | read-only selections
+
+[Local experiment conditions]
+netsh wlan show interfaces: active campus SSID WKU-VPN
+netsh wlan show profiles (campus entries): WKU-VPN, WKU
+netsh wlan show networks (campus entries): WKU-VPN
+Find-NetRoute: all four pinned IPv4 targets selected the connected WLAN
+Get-NetAdapterBinding (WLAN): Leigod Network Technology LightWeight Filter
+ComponentID: nt_nnndisfilter
+Enabled: True
+Current PowerShell administrator token: False
+
+[Steam settings]
+Steam running during the read: False
+config/config.vdf selected value: "Rate" "30000"
+HKCU\Software\Valve\Steam value: Rate (REG_SZ) 30000
+Active download limit on the original session: not observed
+
+[Steam client static inspection]
+SteamUI.dll file version: 11.23.65.88
+SHA-256: 2dfb0a5d50dd90667549cc7d413c7bfb0794c9af4ebaf08bf1cf7d938a11ea93
+0xddb184, 0xddb18c (RVAs): Rate, 30000
+0x62742d–0x627479: references Software\Valve\Steam and Rate, with fallback 0x7530 and string 30000
+0x627485–0x6274ab: passes the resulting value after comparing it with the stored value, through the config store interface
+0x538110 reads the pointer that 0x538d97 stores alongside the GetIClientConfigStore initialization diagnostic
+0x5eeeca and 0x5f98eb: settings get/set branches for download_throttle_rate, separate from the Rate branch above
+
+steamclient64.dll file version: 11.23.65.88
+SHA-256: 669fa08e259277fbf5a1dfe15ce88afe734e89151194304b44d92f418dcc985b
+0x134e458, 0x134e478 (file offsets): SetDownloadThrottleRateKbps, GetDownloadThrottleRateKbps
+
+Static inspection identifies the settings paths. It does not measure an effective download throttle.

@@ -1,5 +1,7 @@
 # WKU-VPN × Steam 网络连接异常 —— 根因诊断报告
 
+> Phase 0 历史报告。结论以 [Phase 0 勘误](../2026-12-01-phase1-controlled-experiments/ERRATUM-phase0.md)、[修订后的 Phase 1 报告](../2026-12-01-phase1-controlled-experiments/report.md)和 [Phase 2 审查](../2026-12-01-phase2-ab/report.md)为准。
+
 - 诊断时间：2026-12-01 13:11 → 13:56（Asia/Shanghai）
 - 主机：`{{HOST}}`（Windows 11，内核 10.0.26300，x64）
 - Steam：`C:\Program Files (x86)\Steam`，客户端版本 1794536281
