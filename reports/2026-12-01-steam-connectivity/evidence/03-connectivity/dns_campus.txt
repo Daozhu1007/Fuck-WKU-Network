@@ -1,0 +1,119 @@
+#################### DNS via campus DNS {{CAMPUS_DNS}} ####################
+--- store.steampowered.com ---
+非权威应答:
+服务器:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+名称:    store.steampowered.com
+Address:  184.29.46.118
+
+--- steamcommunity.com ---
+非权威应答:
+服务器:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+名称:    steamcommunity.com
+Address:  23.44.208.226
+
+--- api.steampowered.com ---
+Address:  {{CAMPUS_DNS}}
+
+名称:    api.steampowered.com
+Addresses:  23.219.170.12
+	  23.219.170.50
+	  23.219.170.59
+	  23.219.170.10
+
+--- login.steampowered.com ---
+非权威应答:
+服务器:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+名称:    login.steampowered.com
+Addresses:  23.219.170.42
+	  23.219.170.48
+
+--- help.steampowered.com ---
+非权威应答:
+服务器:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+名称:    help.steampowered.com
+Address:  23.1.188.211
+
+--- store.akamai.steamstatic.com ---
+非权威应答:
+服务器:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+名称:    store.akamai.steamstatic.com
+Addresses:  23.55.179.24
+	  23.55.179.16
+
+--- cdn.akamai.steamstatic.com ---
+非权威应答:
+服务器:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+名称:    cdn.akamai.steamstatic.com
+Addresses:  23.55.179.24
+	  23.55.179.9
+
+--- cdn.cloudflare.steamstatic.com ---
+名称:    a335.dscr.akamai.net
+Addresses:  2a02:26f0:5d00:6::6011:b39e
+	  2a02:26f0:5d00:6::6011:b3c0
+	  23.214.168.104
+	  23.214.168.123
+Aliases:  cdn.cloudflare.steamstatic.com
+	  cdn.cloudflare.steamstatic.com.edgesuite.net
+
+--- media.steampowered.com ---
+Address:  {{CAMPUS_DNS}}
+
+名称:    a1843.b.akamai.net
+Addresses:  23.55.179.9
+	  23.55.179.24
+Aliases:  media.steampowered.com
+	  cdn.akamai.steamstatic.com.edgesuite.net
+
+--- cdn.steamstatic.com ---
+非权威应答:
+服务器:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+名称:    shared.valve.map.fastly.net
+Address:  146.75.123.52
+Aliases:  cdn.steamstatic.com
+
+--- client-update.akamai.steamstatic.com ---
+名称:    a78.dscw27.akamai.net
+Addresses:  2a02:26f0:7100::1720:ee08
+	  2a02:26f0:7100::213:c6d3
+	  184.27.195.164
+	  184.27.195.184
+Aliases:  client-update.akamai.steamstatic.com
+	  client-update.akamai.steamstatic.com.akamaized.net
+
+--- cmp2-hkg1.steamserver.net ---
+非权威应答:
+服务器:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+名称:    cmp2-hkg1.steamserver.net
+Address:  103.28.54.101
+
+--- alibaba.cdn.steampowered.com ---
+*** UnKnown 找不到 alibaba.cdn.steampowered.com: Non-existent domain
+服务器:  UnKnown
+Address:  {{CAMPUS_DNS}}
+
+--- st.dl.eccdnx.com ---
+	  36.156.81.207
+	  36.156.81.209
+	  36.156.81.205
+	  36.156.81.202
+	  36.156.81.195
+Aliases:  st.dl.eccdnx.com
+	  zqctgdl.v.trpcdn.net
+

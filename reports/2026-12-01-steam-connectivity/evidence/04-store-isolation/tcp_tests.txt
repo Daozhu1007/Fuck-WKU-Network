@@ -1,0 +1,25 @@
+﻿===== TCP reachability to store.steampowered.com IPs =====
+OPEN  184.29.46.118:443   (3408 ms)
+OPEN  184.29.46.118:80   (224 ms)
+OPEN  184.29.46.119:443   (406 ms)
+OPEN  184.29.46.119:80   (414 ms)
+OPEN  184.29.46.120:443   (411 ms)
+OPEN  184.29.46.120:80   (412 ms)
+OPEN  184.29.46.117:443   (409 ms)
+OPEN  184.29.46.117:80   (414 ms)
+
+===== TCP reachability: other Steam Akamai edges =====
+OPEN  23.219.170.10:443   (227 ms)
+OPEN  23.219.170.12:443   (1214 ms)
+OPEN  23.44.208.226:443   (247 ms)
+OPEN  23.197.44.247:443   (239 ms)
+OPEN  23.55.179.16:443   (277 ms)
+OPEN  23.1.188.211:443   (1119 ms)
+OPEN  23.220.68.154:443   (60 ms)
+OPEN  23.214.168.104:443   (108 ms)
+
+===== TCP reachability: control targets =====
+OPEN  www.baidu.com:443   (48 ms)
+OPEN  www.qq.com:443   (45 ms)
+OPEN  www.microsoft.com:443   (300 ms)
+OPEN  github.com:443   (640 ms)

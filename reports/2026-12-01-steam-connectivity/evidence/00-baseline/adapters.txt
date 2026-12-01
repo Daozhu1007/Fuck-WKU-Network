@@ -1,0 +1,17 @@
+
+管理员状态     状态           类型             接口名称
+-------------------------------------------------------------------------
+已启用            已连接            专用               WLAN
+已启用            已断开连接          专用               以太网
+
+=== ADAPTERS ===
+
+Name                               InterfaceIndex InterfaceDescription                     Status       LinkSpeed MacAddress        ifIndex
+----                               -------------- --------------------                     ------       --------- ----------        -------
+������������                                         16 Bluetooth Device (Personal Area Network) Disconnected 3 Mbps    {{MAC}}      16
+vEthernet (WSL (Hyper-V firewall))             38 Hyper-V Virtual Ethernet Adapter         Up           10 Gbps   {{MAC}}      38
+WLAN                                           14 Intel(R) Wi-Fi 6E AX211 160MHz           Up           400 Mbps  {{MAC}}      14
+��̫��                                             8 Intel(R) Ethernet Connection (18) I219-V Disconnected 0 bps     {{MAC}}       8
+
+
+

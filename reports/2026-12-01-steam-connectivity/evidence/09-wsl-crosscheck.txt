@@ -1,0 +1,38 @@
+===== WSL2 cross-check  Tue Dec  1 05:39:01 UTC 2026 UTC =====
+--- ip addr ---
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    inet 127.0.0.1/8 scope host lo
+    inet {{WSL_LO_IP}}/32 brd {{WSL_LO_IP}} scope global lo
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+    inet {{WSL_IP}}/20 brd {{WSL_BCAST}} scope global eth0
+--- default route ---
+default via {{WSL_GW}} dev eth0 proto kernel 
+{{WSL_SUBNET}}/20 dev eth0 proto kernel scope link src {{WSL_IP}} 
+
+--- store.steampowered.com (default DNS) ---
+curl: (28) Operation timed out after 30001 milliseconds with 86220 bytes received
+http=200 conn=0.234297 tls=6.682468 ttfb=9.353294 total=30.001943 size=86220 ip=184.29.46.118
+
+--- store forced to 184.29.46.118 ---
+curl: (28) Connection timed out after 30019 milliseconds
+http=000 conn=0.000000 tls=0.000000 ttfb=0.000000 total=30.019209 size=0
+
+--- store forced to 23.57.64.115 ---
+curl: (28) Operation timed out after 30007 milliseconds with 490175 bytes received
+http=200 conn=0.240629 tls=1.171818 ttfb=3.695182 total=30.007443 size=490175
+
+--- steamcommunity.com ---
+http=200 total=3.946447 size=45758 ip=23.197.44.247
+
+--- throughput: Tsinghua mirror (20MB range) ---
+http=206 bytes=20000001 speed=3042582B/s ip=101.6.15.130
+
+--- throughput: cachefly ---
+http=200 bytes=10485760 speed=2176874B/s ip=205.234.175.175
+
+--- TCP connect latency samples to 184.29.46.118:443 (5x) ---
+tcp_connect=0.000000s
+tcp_connect=0.000000s
+tcp_connect=0.000000s
+tcp_connect=0.000000s
+tcp_connect=0.000000s

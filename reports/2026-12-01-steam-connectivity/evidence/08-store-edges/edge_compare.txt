@@ -1,0 +1,45 @@
+===== store.steampowered.com @ 184.29.46.118  (campus DNS (US edge)) =====
+tcp443=True
+curl: (28) Connection timed out after 30004 milliseconds
+http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=30.004701s size=0 speed=0B/s
+
+===== store.steampowered.com @ 23.57.64.115  (Cloudflare DoH) =====
+tcp443=True
+curl: (28) Operation timed out after 30010 milliseconds with 563567 bytes received
+http=200 conn=0.250486s tls=0.991930s ttfb=2.874027s total=30.010623s size=563567 speed=18778B/s
+
+===== store.steampowered.com @ 23.62.134.98  (Google DoH) =====
+tcp443=True
+curl: (28) Operation timed out after 30008 milliseconds with 530895 bytes received
+http=200 conn=0.307638s tls=1.263847s ttfb=2.558460s total=30.008979s size=530895 speed=17691B/s
+
+===== store.steampowered.com @ 23.48.187.203  (AliDNS) =====
+tcp443=True
+curl: (28) Operation timed out after 30007 milliseconds with 449455 bytes received
+http=200 conn=0.310091s tls=1.405328s ttfb=5.145292s total=30.007864s size=449455 speed=14977B/s
+
+########## repeat 3x on best candidates ##########
+184.29.46.118 attempt1: curl: (28) Failed to connect to store.steampowered.com port 443 after 21048 ms: Could not connect to server
+http=000 total=21.048018s size=0
+184.29.46.118 attempt2: curl: (28) Failed to connect to store.steampowered.com port 443 after 21044 ms: Could not connect to server
+http=000 total=21.044567s size=0
+184.29.46.118 attempt3: curl: (28) Failed to connect to store.steampowered.com port 443 after 21030 ms: Could not connect to server
+http=000 total=21.030737s size=0
+23.57.64.115 attempt1: curl: (28) Operation timed out after 25006 milliseconds with 384495 bytes received
+http=200 total=25.006765s size=384495
+23.57.64.115 attempt2: curl: (28) Operation timed out after 25007 milliseconds with 530929 bytes received
+http=200 total=25.007910s size=530929
+23.57.64.115 attempt3: curl: (28) Operation timed out after 25002 milliseconds with 514574 bytes received
+http=200 total=25.002967s size=514574
+23.62.134.98 attempt1: curl: (28) Operation timed out after 25009 milliseconds with 530947 bytes received
+http=200 total=25.009173s size=530947
+23.62.134.98 attempt2: curl: (28) Operation timed out after 25014 milliseconds with 530790 bytes received
+http=200 total=25.014764s size=530790
+23.62.134.98 attempt3: curl: (28) Operation timed out after 25008 milliseconds with 649107 bytes received
+http=200 total=25.008388s size=649107
+23.48.187.203 attempt1: curl: (28) Operation timed out after 25005 milliseconds with 30039 bytes received
+http=200 total=25.005688s size=30039
+23.48.187.203 attempt2: curl: (28) Operation timed out after 25004 milliseconds with 596092 bytes received
+http=200 total=25.004665s size=596092
+23.48.187.203 attempt3: curl: (28) Operation timed out after 25012 milliseconds with 120943 bytes received
+http=200 total=25.012377s size=120943

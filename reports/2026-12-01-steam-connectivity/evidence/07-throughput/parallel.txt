@@ -1,0 +1,13 @@
+########## Chinese CDN: Aliyun mirror (Beijing/Zhejiang) ##########
+aliyun single http=302 bytes=215 speed_Bps=143 ip=163.181.246.192
+aliyun par4 http=302 bytes=215 speed_Bps=136
+aliyun parallel-wall=s
+
+########## US control: cachefly ##########
+cachefly single http=206 bytes=10485760 speed_Bps=1250105 ip=205.234.175.175
+curl: (28) Operation timed out after 20000 milliseconds with 6892426 out of 10485760 bytes received
+cachefly par4 http=206 bytes=6892426 speed_Bps=344610
+cachefly parallel-wall=s
+
+########## Steam CDN nodes used by this client (eccdnx) ##########
+eccdnx-root single http=416 bytes=203 speed_Bps=222 ip=36.156.81.201

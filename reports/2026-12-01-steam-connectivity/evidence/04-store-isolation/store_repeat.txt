@@ -1,0 +1,68 @@
+########## 10x https://store.steampowered.com/ (sequential) ##########
+--- attempt 1 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21080 ms: Could not connect to server
+http=000 dns=0.029724s conn=0.000000s tls=0.000000s ttfb=0.000000s total=21.080061s ip= size=0
+--- attempt 2 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21039 ms: Could not connect to server
+http=000 dns=0.013129s conn=0.000000s tls=0.000000s ttfb=0.000000s total=21.038662s ip= size=0
+--- attempt 3 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21034 ms: Could not connect to server
+http=000 dns=0.011766s conn=0.000000s tls=0.000000s ttfb=0.000000s total=21.034960s ip= size=0
+--- attempt 4 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21036 ms: Could not connect to server
+http=000 dns=0.018782s conn=0.000000s tls=0.000000s ttfb=0.000000s total=21.036756s ip= size=0
+--- attempt 5 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21054 ms: Could not connect to server
+http=000 dns=0.021518s conn=0.000000s tls=0.000000s ttfb=0.000000s total=21.054232s ip= size=0
+--- attempt 6 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21053 ms: Could not connect to server
+http=000 dns=0.012812s conn=0.000000s tls=0.000000s ttfb=0.000000s total=21.053057s ip= size=0
+--- attempt 7 ---
+curl: (28) Operation timed out after 35015 milliseconds with 0 bytes received
+http=000 dns=0.014173s conn=2.263725s tls=6.596266s ttfb=0.000000s total=35.015167s ip=184.29.46.118 size=0
+--- attempt 8 ---
+curl: (28) Connection timed out after 35013 milliseconds
+http=000 dns=0.023212s conn=0.000000s tls=0.000000s ttfb=0.000000s total=35.013261s ip= size=0
+--- attempt 9 ---
+curl: (28) Connection timed out after 35012 milliseconds
+http=000 dns=0.011782s conn=0.000000s tls=0.000000s ttfb=0.000000s total=35.012349s ip= size=0
+--- attempt 10 ---
+curl: (28) Operation timed out after 35003 milliseconds with 87695 bytes received
+http=200 dns=0.011249s conn=1.222427s tls=9.711236s ttfb=12.904655s total=35.003925s ip=184.29.46.118 size=87695
+
+########## 5x https://store.steampowered.com/ with HTTP/1.1 ##########
+--- attempt 1 ---
+curl: (28) Connection timed out after 35012 milliseconds
+http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=35.012146s ip= size=0
+--- attempt 2 ---
+curl: (28) Connection timed out after 35002 milliseconds
+http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=35.002121s ip= size=0
+--- attempt 3 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21058 ms: Could not connect to server
+http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=21.058737s ip= size=0
+--- attempt 4 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21084 ms: Could not connect to server
+http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=21.084228s ip= size=0
+--- attempt 5 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21057 ms: Could not connect to server
+http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=21.057739s ip= size=0
+
+########## TLS handshake detail (verbose, 1 attempt) ##########
+* Host store.steampowered.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 184.29.46.118
+*   Trying 184.29.46.118:443...
+* connect to 184.29.46.118 port 443 from 0.0.0.0 port 51322 failed: Timed out
+* Failed to connect to store.steampowered.com port 443 after 21047 ms: Could not connect to server
+* closing connection #0
+
+########## store API endpoint 3x ##########
+--- attempt 1 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21049 ms: Could not connect to server
+http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=21.049030s ip=
+--- attempt 2 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21036 ms: Could not connect to server
+http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=21.036220s ip=
+--- attempt 3 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21048 ms: Could not connect to server
+http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=21.048986s ip=

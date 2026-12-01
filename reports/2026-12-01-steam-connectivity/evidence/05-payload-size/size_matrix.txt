@@ -1,0 +1,42 @@
+########## Small vs large payload from store.steampowered.com ##########
+--- GET / (full page) ---
+curl: (28) Connection timed out after 30011 milliseconds
+http=000 size=0 speed=0 total=30.011030 exit=28
+--- GET /robots.txt (small) ---
+curl: (28) Connection timed out after 30013 milliseconds
+http=000 size=0 total=30.013238
+--- GET /api/appdetails appids=730 (json) ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21060 ms: Could not connect to server
+http=000 size=0 total=21.060832
+
+########## Same host, HTTP/1.0 (no keepalive, no chunked) ##########
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21058 ms: Could not connect to server
+http=000 size=0 total=21.058894
+
+########## Range requests: does a fixed-size slice arrive? ##########
+--- Range bytes=0-1023 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21055 ms: Could not connect to server
+http=000 size=0 total=21.055806
+--- Range bytes=0-8191 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21048 ms: Could not connect to server
+http=000 size=0 total=21.048424
+--- Range bytes=0-16383 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21072 ms: Could not connect to server
+http=000 size=0 total=21.072712
+--- Range bytes=0-65535 ---
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21045 ms: Could not connect to server
+http=000 size=0 total=21.045855
+
+########## Control: large transfer from other Steam edges ##########
+--- https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg ---
+http=200 size=34296 speed=14528 total=2.360598 ip=23.55.179.11
+--- https://cdn.akamai.steamstatic.com/steam/apps/730/library_600x900.jpg ---
+http=200 size=38081 speed=16033 total=2.375097 ip=23.55.179.24
+--- https://steamcommunity.com/ ---
+http=200 size=45760 speed=12624 total=3.624839 ip=23.56.212.202
+--- https://api.steampowered.com/ISteamWebAPIUtil/GetServerInfo/v1/ ---
+http=200 size=71 speed=60 total=1.172197 ip=23.219.170.50
+
+########## store.steampowered.com HTTP (port 80) ##########
+curl: (56) Recv failure: Connection was reset
+http=000 size=0 total=0.236566 redirect=

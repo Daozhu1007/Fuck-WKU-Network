@@ -1,0 +1,62 @@
+########## HTTP(S) reachability ##########
+===== https://store.steampowered.com/ =====
+curl: (28) Connection timed out after 25007 milliseconds
+http_code=000 dns=0.025500s connect=0.000000s tls=0.000000s ttfb=0.000000s total=25.007875s ip= port=-1 size=0
+===== https://store.steampowered.com/api/appdetails?appids=730 =====
+curl: (28) Failed to connect to store.steampowered.com port 443 after 21047 ms: Could not connect to server
+http_code=000 dns=0.016001s connect=0.000000s tls=0.000000s ttfb=0.000000s total=21.047886s ip= port=-1 size=0
+===== https://steamcommunity.com/ =====
+http_code=200 dns=0.215471s connect=0.453253s tls=1.867218s ttfb=6.972335s total=8.091674s ip=23.197.44.247 port=443 size=45764
+===== https://api.steampowered.com/ISteamWebAPIUtil/GetServerInfo/v1/ =====
+http_code=200 dns=0.027079s connect=0.263277s tls=3.884541s ttfb=13.605161s total=13.605319s ip=23.219.170.10 port=443 size=71
+===== https://login.steampowered.com/jwt/refresh =====
+http_code=302 dns=0.022369s connect=0.225274s tls=2.354681s ttfb=3.527237s total=3.527321s ip=23.219.170.48 port=443 size=0
+===== https://help.steampowered.com/ =====
+http_code=302 dns=0.026681s connect=7.167574s tls=11.225672s ttfb=19.761511s total=19.761597s ip=23.1.188.211 port=443 size=0
+===== https://store.akamai.steamstatic.com/ =====
+http_code=403 dns=0.036656s connect=0.340206s tls=2.595335s ttfb=2.942634s total=2.942753s ip=23.55.179.16 port=443 size=384
+===== https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg =====
+curl: (56) schannel: server closed abruptly (missing close_notify)
+http_code=000 dns=0.017704s connect=0.299349s tls=6.984573s ttfb=0.000000s total=6.985167s ip=23.55.179.9 port=443 size=0
+===== https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg =====
+http_code=200 dns=0.019982s connect=0.126069s tls=2.284169s ttfb=3.805157s total=4.797484s ip=23.214.168.104 port=443 size=34296
+===== https://media.steampowered.com/ =====
+http_code=200 dns=0.021714s connect=0.119159s tls=0.453444s ttfb=0.664024s total=0.664174s ip=23.55.179.24 port=443 size=45
+===== https://client-update.akamai.steamstatic.com/ =====
+http_code=403 dns=0.024905s connect=0.137687s tls=5.176560s ttfb=8.539362s total=8.539499s ip=184.27.195.164 port=443 size=146
+===== https://st.dl.eccdnx.com/ =====
+http_code=200 dns=0.279352s connect=0.311171s tls=0.730518s ttfb=0.778049s total=0.778101s ip=36.156.81.210 port=443 size=0
+===== https://www.steamstatic.com/ =====
+curl: (6) Could not resolve host: www.steamstatic.com
+http_code=000 dns=0.000000s connect=0.000000s tls=0.000000s ttfb=0.000000s total=1.403557s ip= port=-1 size=0
+
+########## Plain HTTP (captive portal check) ##########
+--- http://connectivitycheck.gstatic.com/generate_204 ---
+curl: (28) Connection timed out after 15004 milliseconds
+http_code=000 redirect= ip= total=15.004909s
+--- http://www.msftconnecttest.com/connecttest.txt ---
+http_code=200 redirect= ip=23.220.68.154 total=0.177563s
+--- http://captive.apple.com/hotspot-detect.html ---
+http_code=200 redirect= ip=39.91.187.101 total=0.105533s
+########## MTU / MSS probe (DF packets) ##########
+--- ping DF to store.steampowered.com ---
+store.steampowered.com payload=1472 -> FAIL
+store.steampowered.com payload=1460 -> FAIL
+store.steampowered.com payload=1400 -> FAIL
+store.steampowered.com payload=1380 -> FAIL
+store.steampowered.com payload=1300 -> FAIL
+store.steampowered.com payload=1200 -> FAIL
+--- ping DF to 8.8.8.8 ---
+8.8.8.8 payload=1472 -> FAIL
+8.8.8.8 payload=1460 -> FAIL
+8.8.8.8 payload=1400 -> FAIL
+8.8.8.8 payload=1380 -> FAIL
+8.8.8.8 payload=1300 -> FAIL
+8.8.8.8 payload=1200 -> FAIL
+--- ping DF to {{GW}} (gateway) ---
+{{GW}} payload=1472 -> OK
+{{GW}} payload=1460 -> OK
+{{GW}} payload=1400 -> OK
+{{GW}} payload=1380 -> OK
+{{GW}} payload=1300 -> OK
+{{GW}} payload=1200 -> OK

@@ -1,0 +1,14 @@
+﻿===== TCP connect success rate, 20 attempts each, 6s timeout =====
+184.29.46.118:443                                 ok= 4/20 fail=16 min=   9ms avg=   14.2ms max=  23ms
+184.29.46.118:80                                  ok=20/20 fail= 0 min=   6ms avg=  149.2ms max=1248ms
+23.56.212.202:443                                 ok=20/20 fail= 0 min= 237ms avg=  254.6ms max= 468ms
+23.219.170.50:443                                 ok=20/20 fail= 0 min=   5ms avg=  235.4ms max=1207ms
+205.234.175.175:443                               ok=20/20 fail= 0 min=   4ms avg=   55.3ms max= 245ms
+39.156.66.10:443                                  ok= 0/20 fail=20 min=   0ms avg=      0ms max=   0ms
+110.242.68.66:443                                 ok= 0/20 fail=20 min=   0ms avg=      0ms max=   0ms
+{{CORE_GW}}:53                                       ok= 0/20 fail=20 min=   0ms avg=      0ms max=   0ms
+
+===== UDP :443 (QUIC reachability, 5 probes) =====
+UDP 184.29.46.118:443 replies=0/5
+UDP 23.56.212.202:443 replies=0/5
+UDP 223.5.5.5:53 replies=0/5

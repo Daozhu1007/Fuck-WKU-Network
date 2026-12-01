@@ -1,0 +1,11 @@
+# Unredacted capture — kept on the acquisition host only.
+# The publication copies live under reports/<date>-<slug>/ and are tracked.
+/evidence/
+/scripts/
+/诊断报告.md
+/.redaction-report.json
+
+# Local scratch
+__pycache__/
+*.pyc
+Thumbs.db

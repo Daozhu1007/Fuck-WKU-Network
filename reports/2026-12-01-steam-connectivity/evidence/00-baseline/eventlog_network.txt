@@ -1,0 +1,505 @@
+
+
+TimeCreated      : 2026/12/1 13:06:11
+ProviderName     : Netwtw14
+Id               : 7021
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 13:06:07
+ProviderName     : Microsoft-Windows-WLAN-AutoConfig
+Id               : 10001
+LevelDisplayName : 信息
+Message          : 已成功启动 WLAN 扩展模块。
+                   
+                   模块路径: C:\WINDOWS\System32\DriverStore\FileRepository\netwtw6e.inf_amd64_70d493b22a8d309e\IntelIHVRouter14.dll
+                   
+
+TimeCreated      : 2026/12/1 13:06:07
+ProviderName     : Microsoft-Windows-WLAN-AutoConfig
+Id               : 4000
+LevelDisplayName : 信息
+Message          : 已成功启动 WLAN 自动配置服务。
+                   
+
+TimeCreated      : 2026/12/1 13:06:05
+ProviderName     : Microsoft-Windows-DHCPv6-Client
+Id               : 51046
+LevelDisplayName : 信息
+Message          : DHCPv6 客户端服务已启动
+
+TimeCreated      : 2026/12/1 13:06:05
+ProviderName     : Microsoft-Windows-Dhcp-Client
+Id               : 50036
+LevelDisplayName : 信息
+Message          : DHCPv4 客户端服务已启动
+
+TimeCreated      : 2026/12/1 13:06:05
+ProviderName     : Microsoft-Windows-Dhcp-Client
+Id               : 50103
+LevelDisplayName : 信息
+Message          : 已针对关闭通知注册 DHCPv4 客户端
+
+TimeCreated      : 2026/12/1 13:06:05
+ProviderName     : Microsoft-Windows-Dhcp-Client
+Id               : 50036
+LevelDisplayName : 信息
+Message          : DHCPv4 客户端服务已启动
+
+TimeCreated      : 2026/12/1 13:05:59
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： HID\Vid_8087&Pid_0AC2\7&26ea9123&0&0000
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 13:05:56
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： HID\VID_17EF&PID_F006&Col05\6&c00634e&1&0004
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 13:05:56
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： HID\VID_17EF&PID_F006&Col01\6&c00634e&1&0000
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 13:05:56
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： USB\VID_27C6&PID_659A\UID109B8526_XXXX_MOC_B0
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 13:05:54
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： {{{DEVICE_GUID}}}\DetectionVerification\5&da38810&0&0
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 13:05:54
+ProviderName     : Netwtw14
+Id               : 7017
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 13:05:53
+ProviderName     : Netwtw14
+Id               : 7010
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 13:05:53
+ProviderName     : Netwtw14
+Id               : 7002
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 13:05:53
+ProviderName     : Netwtw14
+Id               : 7005
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 13:05:53
+ProviderName     : Netwtw14
+Id               : 7006
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 13:05:53
+ProviderName     : Netwtw14
+Id               : 7027
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 13:05:53
+ProviderName     : Netwtw14
+Id               : 7029
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 13:05:53
+ProviderName     : Netwtw14
+Id               : 7036
+LevelDisplayName : 信息
+Message          : \Device\NDMP3 服务处于 Intel(R) Wi-Fi 6E AX211 160MHz 状态。
+
+TimeCreated      : 2026/12/1 13:05:52
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： ROOT\SYSTEM\0002
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 13:05:52
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： ROOT\SYSTEM\0001
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 13:05:52
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： ACPI\IDEA2002\5&2be5f913&0
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 13:05:51
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： PCI\VEN_8086&DEV_7D03&SUBSYS_383D17AA&REV_04\3&11583659&1&20
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 13:05:50
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： ROOT\WINDOWSHELLOFACESOFTWAREDRIVER\0000
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 13:05:50
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： ROOT\DISPLAY\0000
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 12:52:46
+ProviderName     : Microsoft-Windows-WLAN-AutoConfig
+Id               : 4001
+LevelDisplayName : 信息
+Message          : 已成功停止 WLAN 自动配置服务。
+                   
+
+TimeCreated      : 2026/12/1 12:52:45
+ProviderName     : Microsoft-Windows-WLAN-AutoConfig
+Id               : 10002
+LevelDisplayName : 警告
+Message          : WLAN 扩展模块已停止。
+                   
+                   模块路径: C:\WINDOWS\System32\DriverStore\FileRepository\netwtw6e.inf_amd64_70d493b22a8d309e\IntelIHVRouter14.dll
+                   
+
+TimeCreated      : 2026/12/1 12:52:45
+ProviderName     : Microsoft-Windows-Dhcp-Client
+Id               : 50037
+LevelDisplayName : 信息
+Message          : DHCPv4 客户端服务已停止。关机标记值为 1
+
+TimeCreated      : 2026/12/1 12:52:45
+ProviderName     : Microsoft-Windows-Dhcp-Client
+Id               : 50106
+LevelDisplayName : 信息
+Message          : DHCPv4 正在等待 DHCPv6 服务停止
+
+TimeCreated      : 2026/12/1 12:52:45
+ProviderName     : Microsoft-Windows-DHCPv6-Client
+Id               : 51057
+LevelDisplayName : 信息
+Message          : DHCPv6 客户端服务停止操作即将完成。DHCP 上下文引用计数为 1
+
+TimeCreated      : 2026/12/1 12:52:45
+ProviderName     : Microsoft-Windows-DHCPv6-Client
+Id               : 51047
+LevelDisplayName : 信息
+Message          : DHCPv6 客户端服务已停止。关闭标记值为 1
+
+TimeCreated      : 2026/12/1 12:52:45
+ProviderName     : Microsoft-Windows-Dhcp-Client
+Id               : 50105
+LevelDisplayName : 信息
+Message          : DHCPv4 客户端 ProcessDHCPRequestForever 收到 TERMINATE_EVENT
+
+TimeCreated      : 2026/12/1 12:52:45
+ProviderName     : Microsoft-Windows-Dhcp-Client
+Id               : 50104
+LevelDisplayName : 信息
+Message          : DHCPv4 客户端收到关闭通知
+
+TimeCreated      : 2026/12/1 12:48:52
+ProviderName     : Netwtw14
+Id               : 7003
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 12:48:52
+ProviderName     : Netwtw14
+Id               : 7021
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 12:48:52
+ProviderName     : Netwtw14
+Id               : 7021
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 12:48:41
+ProviderName     : Netwtw14
+Id               : 7003
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 12:48:41
+ProviderName     : Netwtw14
+Id               : 7021
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 12:40:29
+ProviderName     : Netwtw14
+Id               : 7003
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 12:40:29
+ProviderName     : Netwtw14
+Id               : 7021
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 12:33:20
+ProviderName     : Netwtw14
+Id               : 7021
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 12:09:49
+ProviderName     : Netwtw14
+Id               : 7003
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 12:09:49
+ProviderName     : Netwtw14
+Id               : 7021
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 12:08:20
+ProviderName     : Netwtw14
+Id               : 7003
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 12:05:19
+ProviderName     : Netwtw14
+Id               : 7003
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 12:05:19
+ProviderName     : Netwtw14
+Id               : 7021
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 12:03:19
+ProviderName     : Netwtw14
+Id               : 7021
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 11:33:14
+ProviderName     : Netwtw14
+Id               : 7021
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 11:33:11
+ProviderName     : Microsoft-Windows-WLAN-AutoConfig
+Id               : 10001
+LevelDisplayName : 信息
+Message          : 已成功启动 WLAN 扩展模块。
+                   
+                   模块路径: C:\WINDOWS\System32\DriverStore\FileRepository\netwtw6e.inf_amd64_70d493b22a8d309e\IntelIHVRouter14.dll
+                   
+
+TimeCreated      : 2026/12/1 11:33:10
+ProviderName     : Microsoft-Windows-WLAN-AutoConfig
+Id               : 4000
+LevelDisplayName : 信息
+Message          : 已成功启动 WLAN 自动配置服务。
+                   
+
+TimeCreated      : 2026/12/1 11:33:09
+ProviderName     : Microsoft-Windows-DHCPv6-Client
+Id               : 51046
+LevelDisplayName : 信息
+Message          : DHCPv6 客户端服务已启动
+
+TimeCreated      : 2026/12/1 11:33:09
+ProviderName     : Microsoft-Windows-Dhcp-Client
+Id               : 50036
+LevelDisplayName : 信息
+Message          : DHCPv4 客户端服务已启动
+
+TimeCreated      : 2026/12/1 11:33:09
+ProviderName     : Microsoft-Windows-Dhcp-Client
+Id               : 50103
+LevelDisplayName : 信息
+Message          : 已针对关闭通知注册 DHCPv4 客户端
+
+TimeCreated      : 2026/12/1 11:33:09
+ProviderName     : Microsoft-Windows-Dhcp-Client
+Id               : 50036
+LevelDisplayName : 信息
+Message          : DHCPv4 客户端服务已启动
+
+TimeCreated      : 2026/12/1 11:33:03
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： HID\Vid_8087&Pid_0AC2\7&26ea9123&0&0000
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 11:33:01
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： HID\VID_17EF&PID_F006&Col05\6&c00634e&1&0004
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 11:33:01
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： HID\VID_17EF&PID_F006&Col01\6&c00634e&1&0000
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 11:33:00
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： USB\VID_27C6&PID_659A\UID109B8526_XXXX_MOC_B0
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 11:32:59
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： {{{DEVICE_GUID}}}\DetectionVerification\5&da38810&0&0
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 11:32:58
+ProviderName     : Netwtw14
+Id               : 7017
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 11:32:58
+ProviderName     : Netwtw14
+Id               : 7010
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 11:32:58
+ProviderName     : Netwtw14
+Id               : 7002
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 11:32:58
+ProviderName     : Netwtw14
+Id               : 7005
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 11:32:58
+ProviderName     : Netwtw14
+Id               : 7006
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 11:32:58
+ProviderName     : Netwtw14
+Id               : 7027
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 11:32:58
+ProviderName     : Netwtw14
+Id               : 7029
+LevelDisplayName : 信息
+Message          : 
+
+TimeCreated      : 2026/12/1 11:32:58
+ProviderName     : Netwtw14
+Id               : 7036
+LevelDisplayName : 信息
+Message          : \Device\NDMP3 服务处于 Intel(R) Wi-Fi 6E AX211 160MHz 状态。
+
+TimeCreated      : 2026/12/1 11:32:57
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： ROOT\SYSTEM\0002
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 11:32:57
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： ROOT\SYSTEM\0001
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 11:32:56
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： ACPI\IDEA2002\5&2be5f913&0
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 11:32:55
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： PCI\VEN_8086&DEV_7D03&SUBSYS_383D17AA&REV_04\3&11583659&1&20
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 11:32:54
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： ROOT\WINDOWSHELLOFACESOFTWAREDRIVER\0000
+                   状态： 0xC0000365
+
+TimeCreated      : 2026/12/1 11:32:54
+ProviderName     : Microsoft-Windows-Kernel-PnP
+Id               : 219
+LevelDisplayName : 警告
+Message          : 驱动程序\Driver\WUDFRd加载失败。
+                   Device： ROOT\DISPLAY\0000
+                   状态： 0xC0000365
+
+
+
+

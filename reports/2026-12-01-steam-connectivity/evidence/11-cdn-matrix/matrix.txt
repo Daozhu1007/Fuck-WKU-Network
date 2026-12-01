@@ -1,0 +1,21 @@
+########## CDN throughput matrix (15s cap each) ##########
+Tsinghua CN (control)              curl: (28) Operation timed out after 15000 milliseconds with 16973483 out of 4762707968 bytes received
+http=200 bytes=16973483 speed=1131587B/s ttfb=0.240072s ip=101.6.15.130
+Cachefly US (control)              http=200 bytes=10485760 speed=2267584B/s ttfb=0.800511s ip=205.234.175.175
+Cloudflare (control)               http=200 bytes=20000000 speed=1759609B/s ttfb=1.631899s ip=172.66.0.218
+jsDelivr/Fastly                    curl: (35) Recv failure: Connection was reset
+http=000 bytes=0 speed=0B/s ttfb=0.000000s ip=
+raw.githubusercontent              http=200 bytes=6728 speed=7032B/s ttfb=0.941305s ip=185.199.111.133
+Akamai (steamstatic)               http=200 bytes=34296 speed=16279B/s ttfb=1.212902s ip=23.55.179.24
+Akamai store static                http=302 bytes=0 speed=0B/s ttfb=2.034191s ip=23.55.179.24
+EA/Akamai 184.29                   curl: (28) Operation timed out after 15005 milliseconds with 15676 bytes received
+http=200 bytes=15676 speed=1044B/s ttfb=7.625269s ip=184.29.44.157
+GOG/Fastly 151.101                 http=302 bytes=26 speed=4B/s ttfb=6.100936s ip=151.101.129.241
+Epic/Tencent HK                    http=401 bytes=216 speed=265B/s ttfb=0.812506s ip=43.159.5.170
+Ubisoft/AWS                        http=302 bytes=138 speed=36B/s ttfb=3.757275s ip=3.168.102.112
+
+########## 3 identical runs of Steam store static asset ##########
+run1 http=200 bytes=34296 speed=15658B/s ip=23.55.179.24
+run2 curl: (56) schannel: server closed abruptly (missing close_notify)
+http=000 bytes=0 speed=0B/s ip=23.55.179.24
+run3 http=200 bytes=34296 speed=15178B/s ip=23.55.179.24
