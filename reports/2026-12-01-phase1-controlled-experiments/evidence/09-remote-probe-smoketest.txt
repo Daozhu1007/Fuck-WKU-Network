@@ -1,0 +1,25 @@
+########## s09_remote_probe ##########
+captured_at=2026-12-01 15:53:29
+host={{HOST}}
+os=Microsoft Windows 11 家庭版 中文版
+ssid=WKU-VPN
+wlan_ip={{CLIENT_IP}}
+default_gateway={{GW}}
+dns[system]=184.29.46.118
+dns[223.5.5.5]=184.29.46.118
+dns[8.8.8.8]=184.29.46.118
+########## tcp connect, 2 attempts each, 6000 ms timeout ##########
+tcp store_vip 184.29.46.118:443 ok=1/2 median=3212ms samples=-1,3212
+tcp store_119 184.29.46.119:443 ok=2/2 median=416ms samples=416,412
+tcp store_alt 23.57.64.115:443 ok=2/2 median=278ms samples=203,278
+tcp akamai_static 23.55.179.24:443 ok=2/2 median=100ms samples=100,99
+tcp cachefly 205.234.175.175:443 ok=2/2 median=237ms samples=237,236
+tcp tsinghua 101.6.15.130:443 ok=2/2 median=241ms samples=241,238
+########## HTTPS timing, store, 3 attempts ##########
+https store attempt=1 ip=184.29.46.118 http=000 conn=0.446281 tls=0.923310 ttfb=0.000000 total=20.011538 size=0 exit=28
+https store attempt=2 ip=184.29.46.118 http=200 conn=0.280825 tls=1.823694 ttfb=3.626435 total=20.001984 size=13839 exit=28
+https store attempt=3 ip=184.29.46.118 http=000 conn=1.231167 tls=7.429432 ttfb=0.000000 total=20.029291 size=0 exit=28
+########## throughput, 12 s cap ##########
+akamai_static bytes=38081 speed=44683B/s ip=23.55.179.24 http=200
+cachefly bytes=10485760 speed=2623227B/s ip=205.234.175.175 http=200
+########## end ##########

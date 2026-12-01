@@ -1,0 +1,67 @@
+########## captured 2026-12-01 15:32:41     ##########
+
+================ 23.57.64.115 ================
+Connecting to 23.57.64.115
+depth=3 C=US, O=Internet Security Research Group, CN=ISRG Root X1
+verify return:1
+depth=2 C=US, O=ISRG, CN=Root YR
+verify return:1
+depth=1 C=US, O=Let's Encrypt, CN=YR2
+verify return:1
+depth=0 CN=store.steampowered.com
+verify return:1
+DONE
+subject=CN=store.steampowered.com
+issuer=C=US, O=Let's Encrypt, CN=YR2
+notBefore=Oct 20 17:29:11 2026 GMT
+notAfter=Jan 18 17:29:10 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:store.steampowered.com
+
+================ 184.29.46.119 ================
+Connecting to 184.29.46.119
+depth=2 C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert Global Root G2
+verify return:1
+depth=1 C=US, O=DigiCert Inc, OU=www.digicert.com, CN=GeoTrust TLS RSA CA G1
+verify return:1
+depth=0 C=US, ST=New York, L=Armonk, O=International Business Machines Corporation, CN=www.ibm.com
+verify return:1
+DONE
+subject=C=US, ST=New York, L=Armonk, O=International Business Machines Corporation, CN=www.ibm.com
+issuer=C=US, O=DigiCert Inc, OU=www.digicert.com, CN=GeoTrust TLS RSA CA G1
+notBefore=Sep 16 00:00:00 2026 GMT
+notAfter=Apr  2 23:59:59 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:www.ibm.com, DNS:1.cms.s81c.com, DNS:1.cmsnew.s81c.com, DNS:1.cmspoc.s81c.com, DNS:1.cmsstage.s81c.com, DNS:1.cmsstagenew.s81c.com, DNS:1.cmstest.s81c.com, DNS:1.dam.s81c.com, DNS:1.damdev.s81c.com, DNS:1.dampreprod.s81c.com, DNS:1.damstage.s81c.com, DNS:1.www.s81c.com, DNS:1.wwwstage.s81c.com, DNS:ap.cms.s81c.com, DNS:api.www.s81c.com, DNS:cdn-prod-edit.cms.ibm.net, DNS:developer.ibm.com, DNS:eu.cms.s81c.com, DNS:ibm.com, DNS:mp.s81c.com, DNS:myibm.ibm.com, DNS:us.cms.s81c.com, DNS:usmr.cms.s81c.com, DNS:www-01.ibm.com, DNS:www-03.ibm.com, DNS:www-05.ibm.com, DNS:www-06.ibm.com, DNS:www-07.ibm.com, DNS:www-112.ibm.com, DNS:www-2000.ibm.com, DNS:www-356.ibm.com, DNS:www-40.ibm.com, DNS:www-50.ibm.com, DNS:www-935.ibm.com, DNS:www-946.ibm.com, DNS:www-969.ibm.com, DNS:www-969stage.ibm.com, DNS:www-api.ibm.com, DNS:www.atss001uat.at.smi.ibm.com, DNS:www.developer.ibm.com, DNS:wwwpoc-112.ibm.com, DNS:wwwpoc.ibm.com, DNS:wwwstage.ibm.com, DNS:wwwtest-112.ibm.com, DNS:wwwtest.ibm.com
+
+================ 23.1.17.37 ================
+48200000:error:8000274C:system library:BIO_connect:Unknown error:../openssl-3.5.5/crypto/bio/bio_sock2.c:183:calling connect()
+48200000:error:10000067:BIO routines:BIO_connect:connect error:../openssl-3.5.5/crypto/bio/bio_sock2.c:185:
+connect:errno=0
+no certificate received
+
+================ 184.29.46.118 ================
+AC3B0000:error:8000274C:system library:BIO_connect:Unknown error:../openssl-3.5.5/crypto/bio/bio_sock2.c:183:calling connect()
+AC3B0000:error:10000067:BIO routines:BIO_connect:connect error:../openssl-3.5.5/crypto/bio/bio_sock2.c:185:
+connect:errno=0
+no certificate received
+
+########## HTTP Server header per edge (HEAD /) ##########
+-- 23.57.64.115
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: text/html; charset=UTF-8
+Expires: Mon, 26 Jul 1997 05:00:00 GMT
+Cache-Control: no-cache
+Content-Security-Policy: default-src blob: data: https: 'unsafe-inline' 'unsafe-eval'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://store.akamai.steamstatic.com/ https://store.akamai.steamstatic.com/ https://recaptcha.net https://www.google.com/recaptcha/ https://www.gstatic.cn/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.youtube.com/ https://s.ytimg.com https://steamcommunity-a.akamaihd.net; object-src 'none'; connect-src 'self' http://store.steampowered.com https://store.steampowered.com http://{{PRIVATE_IP_5}}:27060 ws://{{PRIVATE_IP_5}}:27060 https://community.akamai.steamstatic.com/ https://steamcommunity.com/ https://steamcommunity.com/ wss://community.steam-api.com/websocket/ https://api.steampowered.com/ https://login.steampowered.com/ https://help.steampowered.com/ https://steam.tv/ https://shared.akamai.steamstatic.com/ https://checkout.steampowered.com/ https://*.steamstatic.com https://*.steamcontent.com https://*.valvesoftware.com https://*.steambeta.net https://*.discovery.beta.steamserver.net https://*.cqloud.com https://steambroadcast.akamaized.net https://steambroadcast-test.akamaized.net https://broadcast.st.dl.eccdnx.com https://lv.queniujq.cn https://steambroadcastchat.akamaized.net https://api.steampowered.com https://steamvideo-a.akamaihd.net https://video.st.dl.eccdnx.com https://vd.queniujq.cn https://video.cdn.steamchina.eccdnx.com https://video.cdn.queniuqe.com https://video.cdn.steamchina.queniuam.com https://*.storage.googleapis.com; frame-src 'self' steam:  http://www.youtube.com https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://sketchfab.com https://player.vimeo.com https://steamcommunity.com/ https://login.steampowered.com/ https://help.steampowered.com/ https://checkout.steampowered.com/ https://www.google.com/recaptcha/ https://recaptcha.net/recaptcha/ https://steamcommunity.com/; frame-ancestors 'none';
+-- 184.29.46.119
+HTTP/1.0 403 Forbidden
+Server: AkamaiGHost
+Mime-Version: 1.0
+Content-Type: text/html
+Content-Length: 327
+Expires: Tue, 01 Dec 2026 07:33:32 GMT
+-- 23.1.17.37
+curl: (28) Connection timed out after 12002 milliseconds
+-- 184.29.46.118
+curl: (28) Connection timed out after 12001 milliseconds

@@ -1,0 +1,67 @@
+########## forced SNI x IP matrix, 2 repetitions ##########
+--- rep=1 sni=store.steampowered.com ip=184.29.46.118  15:26:54 ---
+label=forced rep=1 curl: (28) Connection timed out after 18011 milliseconds
+sni=store.steampowered.com ip= http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=18.011132s size=0 exit=28
+--- rep=1 sni=store.steampowered.com ip=184.29.46.119  15:27:12 ---
+label=forced rep=1 sni=store.steampowered.com ip=184.29.46.119 http=403 conn=0.410976s tls=1.289128s ttfb=1.701601s total=1.701657s size=327 exit=0
+--- rep=1 sni=store.steampowered.com ip=23.57.64.115  15:27:14 ---
+label=forced rep=1 sni=store.steampowered.com ip=23.57.64.115 http=200 conn=0.204806s tls=0.634543s ttfb=1.142889s total=9.823997s size=1031564 exit=0
+--- rep=1 sni=store.steampowered.com ip=23.1.17.37  15:27:24 ---
+label=forced rep=1 curl: (28) Connection timed out after 18015 milliseconds
+sni=store.steampowered.com ip= http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=18.015337s size=0 exit=28
+--- rep=1 sni=cdn.akamai.steamstatic.com ip=184.29.46.118  15:27:43 ---
+label=forced rep=1 curl: (28) Connection timed out after 18009 milliseconds
+sni=cdn.akamai.steamstatic.com ip= http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=18.009555s size=0 exit=28
+--- rep=1 sni=cdn.akamai.steamstatic.com ip=184.29.46.119  15:28:02 ---
+label=forced rep=1 sni=cdn.akamai.steamstatic.com ip=184.29.46.119 http=403 conn=0.413549s tls=1.264511s ttfb=1.681292s total=1.681402s size=327 exit=0
+--- rep=1 sni=cdn.akamai.steamstatic.com ip=23.57.64.115  15:28:04 ---
+label=forced rep=1 sni=cdn.akamai.steamstatic.com ip=23.57.64.115 http=403 conn=0.202002s tls=0.646558s ttfb=0.857945s total=0.858056s size=327 exit=0
+--- rep=1 sni=cdn.akamai.steamstatic.com ip=23.1.17.37  15:28:05 ---
+label=forced rep=1 curl: (28) Connection timed out after 18013 milliseconds
+sni=cdn.akamai.steamstatic.com ip= http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=18.013817s size=0 exit=28
+--- rep=2 sni=store.steampowered.com ip=184.29.46.118  15:28:23 ---
+label=forced rep=2 curl: (28) Connection timed out after 18011 milliseconds
+sni=store.steampowered.com ip= http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=18.011744s size=0 exit=28
+--- rep=2 sni=store.steampowered.com ip=184.29.46.119  15:28:41 ---
+label=forced rep=2 sni=store.steampowered.com ip=184.29.46.119 http=403 conn=0.412102s tls=1.252604s ttfb=1.666085s total=1.666165s size=327 exit=0
+--- rep=2 sni=store.steampowered.com ip=23.57.64.115  15:28:43 ---
+label=forced rep=2 sni=store.steampowered.com ip=23.57.64.115 http=200 conn=0.213522s tls=0.654469s ttfb=1.136211s total=9.826649s size=1031560 exit=0
+--- rep=2 sni=store.steampowered.com ip=23.1.17.37  15:28:53 ---
+label=forced rep=2 curl: (28) Connection timed out after 18012 milliseconds
+sni=store.steampowered.com ip= http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=18.012757s size=0 exit=28
+--- rep=2 sni=cdn.akamai.steamstatic.com ip=184.29.46.118  15:29:11 ---
+label=forced rep=2 sni=cdn.akamai.steamstatic.com ip=184.29.46.118 http=403 conn=0.205009s tls=11.035732s ttfb=16.075986s total=16.076062s size=327 exit=0
+--- rep=2 sni=cdn.akamai.steamstatic.com ip=184.29.46.119  15:29:28 ---
+label=forced rep=2 sni=cdn.akamai.steamstatic.com ip=184.29.46.119 http=403 conn=0.413243s tls=1.261187s ttfb=1.678836s total=1.678927s size=327 exit=0
+--- rep=2 sni=cdn.akamai.steamstatic.com ip=23.57.64.115  15:29:30 ---
+label=forced rep=2 sni=cdn.akamai.steamstatic.com ip=23.57.64.115 http=403 conn=0.205353s tls=0.629134s ttfb=0.841647s total=0.841740s size=327 exit=0
+--- rep=2 sni=cdn.akamai.steamstatic.com ip=23.1.17.37  15:29:31 ---
+label=forced rep=2 curl: (28) Connection timed out after 18013 milliseconds
+sni=cdn.akamai.steamstatic.com ip= http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=18.013962s size=0 exit=28
+
+########## baseline: system DNS, no --resolve, 3 attempts ##########
+--- attempt 1  15:29:49 ---
+curl: (28) Operation timed out after 18040 milliseconds with 87980 bytes received
+sni=store.steampowered.com ip=184.29.46.118 http=200 conn=1.239009s tls=1.930120s ttfb=4.834765s total=18.040195s size=87980 exit=28
+--- attempt 2  15:30:07 ---
+curl: (28) Connection timed out after 18005 milliseconds
+sni=store.steampowered.com ip= http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=18.005378s size=0 exit=28
+--- attempt 3  15:30:25 ---
+curl: (28) Connection timed out after 18012 milliseconds
+sni=store.steampowered.com ip= http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=18.012603s size=0 exit=28
+
+--- nslookup via 8.8.8.8 ---
+
+名称:    store.steampowered.com
+Address:  184.29.46.118
+
+--- nslookup via 223.5.5.5 ---
+
+名称:    store.steampowered.com
+Address:  184.29.46.118
+
+--- system resolver ---
+
+名称:    store.steampowered.com
+Address:  184.29.46.118
+

@@ -1,0 +1,48 @@
+########## captured 2026-12-01 15:23:11     ##########
+log=/c/Program Files (x86)/Steam/logs/content_log.txt
+log_mtime=2026-12-01 14:46:59.243017200 +0800
+manifest_mtime=2026-12-01 14:46:59.155330300 +0800
+
+########## rate series, 2026-12-01 ##########
+rate_lines=98
+[2026-12-01 13:08:08] Current download rate: 0.929 Mbps
+[2026-12-01 13:09:09] Current download rate: 0.893 Mbps
+[2026-12-01 13:10:10] Current download rate: 0.962 Mbps
+...
+[2026-12-01 14:44:35] Current download rate: 0.940 Mbps
+[2026-12-01 14:45:36] Current download rate: 0.923 Mbps
+[2026-12-01 14:46:37] Current download rate: 0.952 Mbps
+
+########## session events, 2026-12-01 ##########
+[2026-12-01 13:06:54] Created download interface of type 'CDN' (2) to host xz.pphimalayanrt.com (xz.pphimalayanrt.com)
+[2026-12-01 13:06:54] Created download interface of type 'CDN' (2) to host st.dl.eccdnx.com (st.dl.eccdnx.com)
+[2026-12-01 13:06:54] Created download interface of type 'CDN' (2) to host dl.steam.clngaa.com (dl.steam.clngaa.com)
+[2026-12-01 13:06:54] HTTP (CDN,33) - xz.pphimalayanrt.com (0.0.0.0:0 / 0.0.0.0:0, host: xz.pphimalayanrt.com): AuthenticateDepotID (960171) - Success!
+[2026-12-01 13:08:54] Failed to download all patches, 1 patches missing
+[2026-12-01 13:08:54] AppID 960170 preallocated 29 files (35094 MB, 16736 MB as sparse files) 
+[2026-12-01 13:08:54] AppID 960170 update started : download 0/15672752048, store 0/0, reuse 0/20421393465, delta 0/0, stage 0/36799121819 
+[2026-12-01 13:08:55] HTTP (CDN,29) - st.dl.eccdnx.com (0.0.0.0:0 / 0.0.0.0:0, host: st.dl.eccdnx.com): AuthenticateDepotID (960171) - Success!
+[2026-12-01 13:08:55] HTTP (CDN,30) - dl.steam.clngaa.com (0.0.0.0:0 / 0.0.0.0:0, host: dl.steam.clngaa.com): AuthenticateDepotID (960171) - Success!
+[2026-12-01 13:08:56] HTTP (CDN,29) - st.dl.eccdnx.com (36.156.81.195:80 / 36.156.81.195:80, host: st.dl.eccdnx.com): CDepotHTTPDownloadInterface::CChunkRequestRedirectHandler - allowing redirects to 'http://gstore.val.manlaxy.com/depot/960171/chunk/22e48984ba96a273e3a05cd272b04f16490dcfc7?expiration_time=1796112535&token={{CDN_TOKEN}}'
+
+########## last log line of the day ##########
+[2026-12-01 14:46:59] AppID 960170 App update changed : None
+[2026-12-01 14:46:59] AppID 960170 state changed : Update Required,Fully Installed,Update Queued,Update Started, (Suspended)
+[2026-12-01 14:46:59] AppID 960170 scheduler finished : staying in schedule (result Suspended, state 0x40e) 
+
+########## manifest ##########
+	"name"		"DJMAX RESPECT V"
+	"StateFlags"		"1030"
+	"BytesToDownload"		"15672752048"
+	"BytesDownloaded"		"605026672"
+
+########## derived ##########
+rate_lines_parsed=98
+first=2026-12-01 13:08:08  last=2026-12-01 14:46:37  span=5909 s (98.5 min)
+mean=0.923 Mbps  min=0.678  max=1.014
+implied_bytes_from_mean=681901615 (681.9 MB)
+at_0.9Mbps_46min=310.5 MB
+BytesDownloaded=605026672  BytesToDownload=15672752048  progress=3.86%
+observed_mean_from_manifest=0.819 Mbps
+46min_at_0.9Mbps_progress=1.98%
+

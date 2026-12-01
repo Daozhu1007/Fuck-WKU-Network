@@ -1,0 +1,10 @@
+[2026-12-01 13:06:54] Created download interface of type 'CDN' (2) to host xz.pphimalayanrt.com (xz.pphimalayanrt.com)
+[2026-12-01 13:06:54] Created download interface of type 'CDN' (2) to host st.dl.eccdnx.com (st.dl.eccdnx.com)
+[2026-12-01 13:06:54] Created download interface of type 'CDN' (2) to host dl.steam.clngaa.com (dl.steam.clngaa.com)
+[2026-12-01 13:06:54] HTTP (CDN,33) - xz.pphimalayanrt.com (0.0.0.0:0 / 0.0.0.0:0, host: xz.pphimalayanrt.com): AuthenticateDepotID (960171) - Success!
+[2026-12-01 13:08:54] Failed to download all patches, 1 patches missing
+[2026-12-01 13:08:54] AppID 960170 preallocated 29 files (35094 MB, 16736 MB as sparse files) 
+[2026-12-01 13:08:54] AppID 960170 update started : download 0/15672752048, store 0/0, reuse 0/20421393465, delta 0/0, stage 0/36799121819 
+[2026-12-01 13:08:55] HTTP (CDN,29) - st.dl.eccdnx.com (0.0.0.0:0 / 0.0.0.0:0, host: st.dl.eccdnx.com): AuthenticateDepotID (960171) - Success!
+[2026-12-01 13:08:55] HTTP (CDN,30) - dl.steam.clngaa.com (0.0.0.0:0 / 0.0.0.0:0, host: dl.steam.clngaa.com): AuthenticateDepotID (960171) - Success!
+[2026-12-01 13:08:56] HTTP (CDN,29) - st.dl.eccdnx.com (36.156.81.195:80 / 36.156.81.195:80, host: st.dl.eccdnx.com): CDepotHTTPDownloadInterface::CChunkRequestRedirectHandler - allowing redirects to 'http://gstore.val.manlaxy.com/depot/960171/chunk/22e48984ba96a273e3a05cd272b04f16490dcfc7?expiration_time=1796112535&token={{CDN_TOKEN}}'

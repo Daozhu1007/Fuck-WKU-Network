@@ -1,0 +1,6 @@
+target,concurrency,window_s,bytes,aggregate_Bps
+akamai_steamstatic,1,3.13,228486,72999
+akamai_steamstatic,2,4.93,456972,92692
+akamai_steamstatic,4,9.12,913944,100213
+cachefly,1,10.32,12000000,1162791
+cachefly,4,39.64,48000000,1210898

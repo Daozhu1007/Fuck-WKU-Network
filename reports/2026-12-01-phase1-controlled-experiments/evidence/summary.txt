@@ -1,0 +1,65 @@
+
+==============================================================================
+E1  TCP establishment, Windows stack (s01, 6 s timeout, 8 interleaved rounds)
+==============================================================================
+target                     n    ok      min   median bands
+store_vip_443              8     8      195      737 {'0.5-1.5s': 2, '1.5-4s': 2, '50-500ms': 4}
+store_vip_80               8     8      217      414 {'1.5-4s': 2, '50-500ms': 5, '0.5-1.5s': 1}
+store_vip_8443             8     0       -1      nan {'timeout': 8}
+store_119_443              8     8      409      422 {'50-500ms': 8}
+store_120_443              8     8      408      412 {'50-500ms': 8}
+store_alt_443              8     8      201      203 {'50-500ms': 8}
+store_new_443              8     8      197      225 {'50-500ms': 6, '1.5-4s': 1, '0.5-1.5s': 1}
+akamai_static              8     8       99      116 {'50-500ms': 8}
+steam_api                  8     8      198      220 {'50-500ms': 8}
+cachefly                   8     8      236      240 {'50-500ms': 8}
+
+==============================================================================
+E1b store VIP, 25 s timeout (s01 long run)
+==============================================================================
+attempts=12 ok=8 fail=4
+ok_ms   = [225, 224, 226, 214, 200, 1207, 220, 232]
+fail_ms = [21044, 21043, 21027, 21033]
+
+==============================================================================
+E2  Throughput vs concurrency (s05)
+==============================================================================
+akamai_steamstatic   C=1 window=3.13s bytes=228486 aggregate=72999 B/s
+akamai_steamstatic   C=2 window=4.93s bytes=456972 aggregate=92692 B/s
+akamai_steamstatic   C=4 window=9.12s bytes=913944 aggregate=100213 B/s
+cachefly             C=1 window=10.32s bytes=12000000 aggregate=1162791 B/s
+cachefly             C=4 window=39.64s bytes=48000000 aggregate=1210898 B/s
+
+==============================================================================
+E3  TCP counters around fixed transfers (s06)
+==============================================================================
+bytes=380810 wall=12.62s
+akamai_steamstatic: segments_sent_delta=1687 retransmitted_delta=0 ratio=0.000% failed_conn_delta=1 reset_delta=1 bytes=380810 throughput=30175B/s
+bytes=31457280 wall=8.81s
+cachefly_control: segments_sent_delta=4996 retransmitted_delta=0 ratio=0.000% failed_conn_delta=0 reset_delta=1 bytes=31457280 throughput=3570633B/s
+bytes=380810 wall=4.90s
+akamai_steamstatic: segments_sent_delta=3112 retransmitted_delta=13 ratio=0.418% failed_conn_delta=1 reset_delta=19 bytes=380810 throughput=77716B/s
+
+==============================================================================
+E4  Steam download audit (s07)
+==============================================================================
+rate_lines_parsed=98
+first=2026-12-01 13:08:08  last=2026-12-01 14:46:37  span=5909 s (98.5 min)
+mean=0.923 Mbps  min=0.678  max=1.014
+implied_bytes_from_mean=681901615 (681.9 MB)
+at_0.9Mbps_46min=310.5 MB
+BytesDownloaded=605026672  BytesToDownload=15672752048  progress=3.86%
+observed_mean_from_manifest=0.819 Mbps
+46min_at_0.9Mbps_progress=1.98%
+
+==============================================================================
+E5  WSL2 stack connect latency (s08)
+==============================================================================
+store_vip        n=8 ok=8 samples=[1215, 1237, 3298, 433, 2243, 210, 210, 207]
+store_vip_80     n=8 ok=8 samples=[230, 220, 1253, 224, 213, 202, 3286, 460]
+store_vip_8443   n=8 ok=0 samples=[6014, 6007, 6004, 6006, 6010, 6006, 6004, 6028]
+store_119        n=8 ok=8 samples=[439, 434, 456, 421, 423, 423, 439, 432]
+akamai_static    n=8 ok=8 samples=[127, 151, 127, 120, 119, 124, 115, 127]
+steam_api        n=8 ok=8 samples=[379, 268, 234, 208, 207, 209, 224, 212]
+cachefly         n=8 ok=8 samples=[249, 282, 257, 251, 248, 245, 263, 255]
+tuna             n=8 ok=8 samples=[219, 233, 215, 217, 262, 277, 229, 145]

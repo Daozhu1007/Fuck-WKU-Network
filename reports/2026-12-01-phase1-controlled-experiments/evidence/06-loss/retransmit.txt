@@ -1,0 +1,13 @@
+########## captured 2026-12-01 16:04:05     ##########
+===== akamai_steamstatic  16:04:05 =====
+before: 2238 249 389 295 66 493184 277215 867
+after : 2242 250 390 296 64 494079 278011 867
+bytes=380810 wall=5.02s
+akamai_steamstatic: segments_sent_delta=796 retransmitted_delta=0 ratio=0.000% failed_conn_delta=1 reset_delta=1 bytes=380810 throughput=75859B/s
+
+===== cachefly_control  16:04:11 =====
+before: 2242 250 390 296 64 494130 278037 867
+after : 2246 252 390 297 63 499900 284069 869
+bytes=31457280 wall=9.54s
+cachefly_control: segments_sent_delta=6032 retransmitted_delta=2 ratio=0.033% failed_conn_delta=0 reset_delta=1 bytes=31457280 throughput=3297409B/s
+

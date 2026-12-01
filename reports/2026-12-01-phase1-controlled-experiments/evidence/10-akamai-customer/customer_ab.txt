@@ -1,0 +1,30 @@
+########## captured 2026-12-01 15:50:07     ##########
+########## 2 passes, 15 s cap, redirects followed ##########
+
+================ pass 1 ================
+IBM          http=200 ip=23.62.105.36 tls=1.264916s ttfb=1.900701s total=2.794314s size=215472 speed=77110B/s
+Adobe        http=200 ip=23.49.104.182 tls=0.159492s ttfb=0.224506s total=0.224598s size=7 speed=31B/s
+Apple        http=200 ip=111.1.166.69 tls=0.212463s ttfb=0.230530s total=0.305457s size=254714 speed=833878B/s
+Microsoft    curl: (28) Operation timed out after 15015 milliseconds with 0 bytes received
+http=000 ip=23.55.210.102 tls=0.864661s ttfb=0.000000s total=15.015607s size=0 speed=0B/s
+NVIDIA       http=200 ip=112.90.90.90 tls=1.262875s ttfb=1.490366s total=1.751965s size=724632 speed=413611B/s
+Steam store  curl: (28) Operation timed out after 15004 milliseconds with 0 bytes received
+http=000 ip=184.29.46.118 tls=5.705018s ttfb=0.000000s total=15.004366s size=0 speed=0B/s
+
+================ pass 2 ================
+IBM          http=200 ip=23.62.105.36 tls=1.025125s ttfb=1.539841s total=2.247854s size=215472 speed=95856B/s
+Adobe        http=200 ip=23.49.104.182 tls=0.136419s ttfb=0.195201s total=0.195296s size=7 speed=35B/s
+Apple        http=200 ip=111.1.166.66 tls=0.059393s ttfb=0.077132s total=0.144154s size=254714 speed=1766957B/s
+Microsoft    http=200 ip=23.55.210.102 tls=1.246719s ttfb=2.230491s total=3.661074s size=201253 speed=54971B/s
+NVIDIA       http=200 ip=112.90.90.90 tls=1.653560s ttfb=2.018584s total=2.286414s size=724632 speed=316929B/s
+Steam store  curl: (28) Operation timed out after 15009 milliseconds with 13839 bytes received
+http=200 ip=184.29.46.118 tls=11.549238s ttfb=14.355766s total=15.009449s size=13839 speed=922B/s
+
+########## plain HTTP (no SNI) to the same customers ##########
+IBM          http=200 ip=23.62.105.36 ttfb=2.042480s total=2.761505s size=215472 speed=78027B/s
+Adobe        http=200 ip=23.49.104.182 ttfb=0.412952s total=0.413048s size=7 speed=16B/s
+Apple        http=200 ip=112.13.108.11 ttfb=0.105340s total=0.172187s size=254714 speed=1479287B/s
+Microsoft    http=200 ip=23.55.210.102 ttfb=0.533466s total=2.662706s size=201253 speed=75582B/s
+NVIDIA       http=200 ip=112.90.90.90 ttfb=1.464711s total=1.721277s size=724632 speed=420985B/s
+Steam store  curl: (56) Recv failure: Connection was reset
+http=000 ip=184.29.46.118 ttfb=0.000000s total=0.473302s size=0 speed=0B/s

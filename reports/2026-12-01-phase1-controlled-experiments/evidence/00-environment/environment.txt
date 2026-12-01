@@ -1,0 +1,218 @@
+﻿
+########## captured_at ##########
+2026-12-01 15:22:58 +08:00
+epoch=1796109778
+
+########## os ##########
+Caption     : Microsoft Windows 11 家庭版 中文版
+Version     : 10.0.26300
+BuildNumber : 26300
+
+########## adapters ##########
+Name                                  InterfaceDescription                      Status       LinkSpeed MacAddress      
+----                                  --------------------                      ------       --------- ----------      
+本地连接* 8                               WAN Miniport (IP)                         Up           0 bps                     
+本地连接* 3                               WAN Miniport (SSTP)                       Disconnected 0 bps                     
+本地连接* 1                               Microsoft Wi-Fi Direct Virtual Adapter    Disconnected 0 bps     {{MAC}}
+蓝牙网络连接                                Bluetooth Device (Personal Area Network)  Disconnected 3 Mbps    {{MAC}}
+本地连接* 4                               WAN Miniport (IKEv2)                      Disconnected 0 bps                     
+WLAN                                  Intel(R) Wi-Fi 6E AX211 160MHz            Up           400 Mbps  {{MAC}}
+本地连接* 5                               WAN Miniport (L2TP)                       Disconnected 0 bps                     
+Teredo Tunneling Pseudo-Interface                                               Not Present  0 bps                     
+vEthernet (WSL (Hyper-V firewall))    Hyper-V Virtual Ethernet Adapter          Up           10 Gbps   {{MAC}}
+以太网(内核调试器)                            Microsoft Kernel Debug Network Adapter    Not Present  0 bps                     
+本地连接* 2                               Microsoft Wi-Fi Direct Virtual Adapter #2 Disconnected 0 bps     {{MAC}}
+以太网                                   Intel(R) Ethernet Connection (18) I219-V  Disconnected 0 bps     {{MAC}}
+本地连接* 6                               WAN Miniport (PPTP)                       Disconnected 0 bps                     
+本地连接* 7                               WAN Miniport (PPPOE)                      Disconnected 0 bps                     
+Microsoft IP-HTTPS Platform Interface                                           Not Present  0 bps                     
+vSwitch (WSL (Hyper-V firewall))      Hyper-V Virtual Switch Extension Adapter  Up           10 Gbps                   
+本地连接* 10                              WAN Miniport (Network Monitor)            Up           0 bps                     
+6to4 Adapter                                                                    Not Present  0 bps                     
+本地连接* 9                               WAN Miniport (IPv6)                       Up           0 bps
+
+########## ipv4 config ##########
+InterfaceAlias                     IPAddress       PrefixLength PrefixOrigin
+--------------                     ---------       ------------ ------------
+vEthernet (WSL (Hyper-V firewall)) {{WSL_GW}}              20       Manual
+本地连接* 2                            {{PRIVATE_IP_1}}            16    WellKnown
+蓝牙网络连接                             {{PRIVATE_IP_2}}           16    WellKnown
+本地连接* 1                            {{PRIVATE_IP_3}}             16    WellKnown
+以太网                                {{PRIVATE_IP_4}}            16    WellKnown
+WLAN                               {{CLIENT_IP}}              16         Dhcp
+Loopback Pseudo-Interface 1        {{PRIVATE_IP_5}}                  8    WellKnown
+
+########## default routes ##########
+DestinationPrefix NextHop   InterfaceAlias RouteMetric ifMetric
+----------------- -------   -------------- ----------- --------
+0.0.0.0/0         {{GW}} WLAN                     0
+
+########## dns servers ##########
+InterfaceAlias                     ServerAddresses
+--------------                     ---------------
+以太网                                {{{PRIVATE_IP_6}}}  
+本地连接* 1                            {}             
+本地连接* 2                            {}             
+WLAN                               {{{CAMPUS_DNS}}}    
+蓝牙网络连接                             {}             
+Loopback Pseudo-Interface 1        {}             
+vEthernet (WSL (Hyper-V firewall)) {}
+
+########## mtu ##########
+InterfaceAlias                          NlMtu ConnectionState
+--------------                          ----- ---------------
+vEthernet (WSL (Hyper-V firewall))       1500       Connected
+本地连接* 2                                  1500    Disconnected
+蓝牙网络连接                                   1500    Disconnected
+本地连接* 1                                  1500    Disconnected
+以太网                                      1500    Disconnected
+WLAN                                     1500       Connected
+Loopback Pseudo-Interface 1        4294967295       Connected
+
+########## wlan ##########
+绯荤粺涓婃湁 1 涓帴鍙? 
+
+    鍚嶇О                   : WLAN
+    璇存槑            : Intel(R) Wi-Fi 6E AX211 160MHz
+    GUID                   : b8a78e36-428e-41f6-be21-98a70645ea50
+    鐗╃悊鍦板潃       : {{MAC}}
+    鐣岄潰绫诲瀷         : 涓昏
+    鐘舵€?                 : 宸茶繛鎺?
+    SSID                   : WKU-VPN
+    AP BSSID               : {{AP_BSSID}}
+    娉㈡                   : 5 GHz
+    閫氶亾                : 36
+    Connected Akm-cipher 锛?[ akm = 00-0f-ac锛?2锛?cipher = 00-0f-ac锛?4 ]
+    缃戠粶绫诲瀷               : 缁撴瀯
+    鏃犵嚎鐢电被鍨?            : 802.11ac
+    韬唤楠岃瘉               : WPA2 - 涓汉
+    瀵嗙爜                 : CCMP
+    杩炴帴妯″紡        : 鑷姩杩炴帴
+    鎺ユ敹閫熺巼(Mbps)         : 400
+    浼犺緭閫熺巼 (Mbps)        : 360
+    淇″彿                   : 99%
+    Rssi                   : -25
+    閰嶇疆鏂囦欢               : WKU-VPN 
+宸查厤缃?    QoS MSCS锛?0
+    宸查厤缃?QoS 鏄犲皠锛?0
+    绛栫暐鍏佽鐨?QoS 鏄犲皠 锛?0
+
+########## wlan profiles ##########
+鎺ュ彛 WLAN 涓婄殑閰嶇疆鏂囦欢: 
+
+
+缁勭瓥鐣ラ厤缃枃浠?鍙)
+---------------------------------
+    <鏃?
+
+鐢ㄦ埛閰嶇疆鏂囦欢
+-------------
+    鎵€鏈夌敤鎴烽厤缃枃浠?: Limitime
+    鎵€鏈夌敤鎴烽厤缃枃浠?: WKU-VPN
+    鎵€鏈夌敤鎴烽厤缃枃浠?: WKU
+    鎵€鏈夌敤鎴烽厤缃枃浠?: NRIAT
+    鎵€鏈夌敤鎴烽厤缃枃浠?: Binshousi
+    鎵€鏈夌敤鎴烽厤缃枃浠?: ICT&SV
+    鎵€鏈夌敤鎴烽厤缃枃浠?: BIGPIZZA
+    鎵€鏈夌敤鎴烽厤缃枃浠?: CU-9874-5G
+    鎵€鏈夌敤鎴烽厤缃枃浠?: 鏉ㄩ樋骞宠嚜鍔╃墰鑲夌伀閿?5G
+    鎵€鏈夌敤鎴烽厤缃枃浠?: Lush
+    鎵€鏈夌敤鎴烽厤缃枃浠?: 2202NotFound_5G
+    鎵€鏈夌敤鎴烽厤缃枃浠?: 2202NotFound
+    鎵€鏈夌敤鎴烽厤缃枃浠?: 2202Bedroom_5G
+    鎵€鏈夌敤鎴烽厤缃枃浠?: MINECRAFTOREVER_5G
+    鎵€鏈夌敤鎴烽厤缃枃浠?: ZTE-75XHsK
+    鎵€鏈夌敤鎴烽厤缃枃浠?: TP-LINK_5079
+    鎵€鏈夌敤鎴烽厤缃枃浠?: CU_batp
+    鎵€鏈夌敤鎴烽厤缃枃浠?: ly123321
+    鎵€鏈夌敤鎴烽厤缃枃浠?: ly123321-5G
+    鎵€鏈夌敤鎴烽厤缃枃浠?: Xiaomi 14 Pro
+    鎵€鏈夌敤鎴烽厤缃枃浠?: ChinaNet-Starbucks
+    鎵€鏈夌敤鎴烽厤缃枃浠?: i-hengshui
+    鎵€鏈夌敤鎴烽厤缃枃浠?: CU_PssN_5G
+    鎵€鏈夌敤鎴烽厤缃枃浠?: 416
+    鎵€鏈夌敤鎴烽厤缃枃浠?: WKU-VISITOR
+    鎵€鏈夌敤鎴烽厤缃枃浠?: MIFI-34D5
+    鎵€鏈夌敤鎴烽厤缃枃浠?: STUDENT-TELCOM
+    鎵€鏈夌敤鎴烽厤缃枃浠?: JinJiangHotels
+    鎵€鏈夌敤鎴烽厤缃枃浠?: JinJiangHotels-5G
+    鎵€鏈夌敤鎴烽厤缃枃浠?: TP-LINK_5G_F90B
+
+########## adapter bindings (WLAN) ##########
+ComponentID     DisplayName                                  Enabled
+-----------     -----------                                  -------
+ms_l1vhlwf      嵌套网络虚拟化                                         True
+ms_tcpip        Internet 协议版本 4 (TCP/IPv4)                      True
+ms_implat       Microsoft 网络适配器多路传送器协议                         False
+ms_lldp         Microsoft LLDP 协议驱动程序                           True
+ms_rspndr       链路层拓扑发现响应程序                                     True
+ms_tcpip6       Internet 协议版本 6 (TCP/IPv6)                     False
+ms_lltdio       链路层拓扑发现映射器 I/O 驱动程序                             True
+vms_pp          Hyper-V 可扩展的虚拟交换机                              False
+ms_msclient     Microsoft 网络客户端                                 True
+ms_server       Microsoft 网络的文件和打印机共享                           True
+ms_l2bridge     桥驱动程序                                           True
+nt_nnndisfilter Leigod Network Technology LightWeight Filter    True
+ms_pacer        QoS 数据包计划程序                                     True
+
+########## filter drivers bound to the WLAN miniport ##########
+ComponentID : nt_nnndisfilter
+DisplayName : Leigod Network Technology LightWeight Filter
+Enabled     : True
+
+########## leigod driver service state ##########
+SERVICE_NAME: nnndisfilter 
+        TYPE               : 1  KERNEL_DRIVER  
+        STATE              : 4  RUNNING 
+                                (STOPPABLE, NOT_PAUSABLE, IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0  (0x0)
+        SERVICE_EXIT_CODE  : 0  (0x0)
+        CHECKPOINT         : 0x0
+        WAIT_HINT          : 0x0
+
+[SC] QueryServiceConfig 成功
+
+SERVICE_NAME: nnndisfilter
+        TYPE               : 1  KERNEL_DRIVER 
+        START_TYPE         : 1   SYSTEM_START
+        ERROR_CONTROL      : 1   NORMAL
+        BINARY_PATH_NAME   : \SystemRoot\system32\DRIVERS\nnndisfilter.sys
+        LOAD_ORDER_GROUP   : NDIS
+        TAG                : 18
+        DISPLAY_NAME       : Leigod Network Technology LightWeight Filter
+        DEPENDENCIES       : 
+        SERVICE_START_NAME :
+
+########## proxy / hosts (read-only) ##########
+WinHTTP: 褰撳墠鐨?WinHTTP 浠ｇ悊鏈嶅姟鍣ㄨ缃?
+
+    鐩存帴璁块棶(娌℃湁浠ｇ悊鏈嶅姟鍣?銆?
+WinINET ProxyEnable: 0
+WinINET ProxyServer: {{PRIVATE_IP_5}}:7897
+hosts non-comment lines:
+
+
+########## vpn / proxy processes ##########
+Id ProcessName                     Path                                                                             
+   -- -----------                     ----                                                                             
+ 6948 clash-verge-service                                                                                              
+15292 IntelConnect                                                                                                     
+ 7256 IntelConnectivityNetworkService                                                                                  
+14268 IntelConnectService                                                                                              
+ 4000 WeChatAppEx                     C:\Users\{{USER}}\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\WeCh...
+ 5388 WeChatAppEx                     C:\Users\{{USER}}\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\WeCh...
+ 6484 WeChatAppEx                     C:\Users\{{USER}}\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\WeCh...
+16664 WeChatAppEx                     C:\Users\{{USER}}\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\WeCh...
+20216 WeChatAppEx                     C:\Users\{{USER}}\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\WeCh...
+20548 WeChatAppEx                     C:\Users\{{USER}}\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\WeCh...
+26720 WeChatAppEx                     C:\Users\{{USER}}\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\WeCh...
+28992 WeChatAppEx                     C:\Users\{{USER}}\AppData\Roaming\Tencent\xwechat\xplugin\plugins\RadiumWMPF\WeCh...
+
+########## steam download state ##########
+
+manifest_mtime=2026-12-01 14:46:59
+"name"		"DJMAX RESPECT V"
+"StateFlags"		"1030"
+"BytesToDownload"		"15672752048"
+"BytesDownloaded"		"605026672"
+

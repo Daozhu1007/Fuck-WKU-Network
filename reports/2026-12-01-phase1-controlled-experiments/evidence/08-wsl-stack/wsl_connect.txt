@@ -1,0 +1,90 @@
+########## captured 2026-12-01 15:46:20 CST ##########
+kernel=6.6.87.2-microsoft-standard-WSL2
+ip={{PRIVATE_IP_15}}/20
+resolv.conf:
+nameserver {{PRIVATE_IP_16}}
+
+########## /dev/tcp connect latency, 8 rounds, 6 s timeout ##########
+round=1 target=store_vip host=184.29.46.118 port=443 result=OK elapsed_ms=1215
+round=1 target=store_vip_80 host=184.29.46.118 port=80 result=OK elapsed_ms=230
+round=1 target=store_vip_8443 host=184.29.46.118 port=8443 result=FAIL elapsed_ms=6014
+round=1 target=store_119 host=184.29.46.119 port=443 result=OK elapsed_ms=439
+round=1 target=akamai_static host=23.55.179.24 port=443 result=OK elapsed_ms=127
+round=1 target=steam_api host=23.219.170.50 port=443 result=OK elapsed_ms=379
+round=1 target=cachefly host=205.234.175.175 port=443 result=OK elapsed_ms=249
+round=1 target=tuna host=101.6.15.130 port=443 result=OK elapsed_ms=219
+round=2 target=store_vip host=184.29.46.118 port=443 result=OK elapsed_ms=1237
+round=2 target=store_vip_80 host=184.29.46.118 port=80 result=OK elapsed_ms=220
+round=2 target=store_vip_8443 host=184.29.46.118 port=8443 result=FAIL elapsed_ms=6007
+round=2 target=store_119 host=184.29.46.119 port=443 result=OK elapsed_ms=434
+round=2 target=akamai_static host=23.55.179.24 port=443 result=OK elapsed_ms=151
+round=2 target=steam_api host=23.219.170.50 port=443 result=OK elapsed_ms=268
+round=2 target=cachefly host=205.234.175.175 port=443 result=OK elapsed_ms=282
+round=2 target=tuna host=101.6.15.130 port=443 result=OK elapsed_ms=233
+round=3 target=store_vip host=184.29.46.118 port=443 result=OK elapsed_ms=3298
+round=3 target=store_vip_80 host=184.29.46.118 port=80 result=OK elapsed_ms=1253
+round=3 target=store_vip_8443 host=184.29.46.118 port=8443 result=FAIL elapsed_ms=6004
+round=3 target=store_119 host=184.29.46.119 port=443 result=OK elapsed_ms=456
+round=3 target=akamai_static host=23.55.179.24 port=443 result=OK elapsed_ms=127
+round=3 target=steam_api host=23.219.170.50 port=443 result=OK elapsed_ms=234
+round=3 target=cachefly host=205.234.175.175 port=443 result=OK elapsed_ms=257
+round=3 target=tuna host=101.6.15.130 port=443 result=OK elapsed_ms=215
+round=4 target=store_vip host=184.29.46.118 port=443 result=OK elapsed_ms=433
+round=4 target=store_vip_80 host=184.29.46.118 port=80 result=OK elapsed_ms=224
+round=4 target=store_vip_8443 host=184.29.46.118 port=8443 result=FAIL elapsed_ms=6006
+round=4 target=store_119 host=184.29.46.119 port=443 result=OK elapsed_ms=421
+round=4 target=akamai_static host=23.55.179.24 port=443 result=OK elapsed_ms=120
+round=4 target=steam_api host=23.219.170.50 port=443 result=OK elapsed_ms=208
+round=4 target=cachefly host=205.234.175.175 port=443 result=OK elapsed_ms=251
+round=4 target=tuna host=101.6.15.130 port=443 result=OK elapsed_ms=217
+round=5 target=store_vip host=184.29.46.118 port=443 result=OK elapsed_ms=2243
+round=5 target=store_vip_80 host=184.29.46.118 port=80 result=OK elapsed_ms=213
+round=5 target=store_vip_8443 host=184.29.46.118 port=8443 result=FAIL elapsed_ms=6010
+round=5 target=store_119 host=184.29.46.119 port=443 result=OK elapsed_ms=423
+round=5 target=akamai_static host=23.55.179.24 port=443 result=OK elapsed_ms=119
+round=5 target=steam_api host=23.219.170.50 port=443 result=OK elapsed_ms=207
+round=5 target=cachefly host=205.234.175.175 port=443 result=OK elapsed_ms=248
+round=5 target=tuna host=101.6.15.130 port=443 result=OK elapsed_ms=262
+round=6 target=store_vip host=184.29.46.118 port=443 result=OK elapsed_ms=210
+round=6 target=store_vip_80 host=184.29.46.118 port=80 result=OK elapsed_ms=202
+round=6 target=store_vip_8443 host=184.29.46.118 port=8443 result=FAIL elapsed_ms=6006
+round=6 target=store_119 host=184.29.46.119 port=443 result=OK elapsed_ms=423
+round=6 target=akamai_static host=23.55.179.24 port=443 result=OK elapsed_ms=124
+round=6 target=steam_api host=23.219.170.50 port=443 result=OK elapsed_ms=209
+round=6 target=cachefly host=205.234.175.175 port=443 result=OK elapsed_ms=245
+round=6 target=tuna host=101.6.15.130 port=443 result=OK elapsed_ms=277
+round=7 target=store_vip host=184.29.46.118 port=443 result=OK elapsed_ms=210
+round=7 target=store_vip_80 host=184.29.46.118 port=80 result=OK elapsed_ms=3286
+round=7 target=store_vip_8443 host=184.29.46.118 port=8443 result=FAIL elapsed_ms=6004
+round=7 target=store_119 host=184.29.46.119 port=443 result=OK elapsed_ms=439
+round=7 target=akamai_static host=23.55.179.24 port=443 result=OK elapsed_ms=115
+round=7 target=steam_api host=23.219.170.50 port=443 result=OK elapsed_ms=224
+round=7 target=cachefly host=205.234.175.175 port=443 result=OK elapsed_ms=263
+round=7 target=tuna host=101.6.15.130 port=443 result=OK elapsed_ms=229
+round=8 target=store_vip host=184.29.46.118 port=443 result=OK elapsed_ms=207
+round=8 target=store_vip_80 host=184.29.46.118 port=80 result=OK elapsed_ms=460
+round=8 target=store_vip_8443 host=184.29.46.118 port=8443 result=FAIL elapsed_ms=6028
+round=8 target=store_119 host=184.29.46.119 port=443 result=OK elapsed_ms=432
+round=8 target=akamai_static host=23.55.179.24 port=443 result=OK elapsed_ms=127
+round=8 target=steam_api host=23.219.170.50 port=443 result=OK elapsed_ms=212
+round=8 target=cachefly host=205.234.175.175 port=443 result=OK elapsed_ms=255
+round=8 target=tuna host=101.6.15.130 port=443 result=OK elapsed_ms=145
+
+########## TLS timing from the Linux stack ##########
+-- rep=1 ip=184.29.46.118 15:47:49
+curl: (28) Connection timed out after 20000 milliseconds
+ip=184.29.46.118 http=000 conn=0.000000s tls=0.000000s ttfb=0.000000s total=19.999536s size=0 exit=28
+-- rep=2 ip=184.29.46.118 15:48:09
+curl: (28) Operation timed out after 20000 milliseconds with 49152 bytes received
+ip=184.29.46.118 http=200 conn=0.200253s tls=0.607455s ttfb=3.048800s total=20.000477s size=49152 exit=28
+-- rep=1 ip=184.29.46.119 15:48:29
+ip=184.29.46.119 http=403 conn=0.412199s tls=1.253638s ttfb=1.664059s total=1.664140s size=327 exit=0
+-- rep=2 ip=184.29.46.119 15:48:31
+ip=184.29.46.119 http=403 conn=0.410627s tls=1.241010s ttfb=1.656811s total=1.656895s size=327 exit=0
+-- rep=1 ip=23.57.64.115 15:48:33
+ip=23.57.64.115 http=200 conn=0.201936s tls=0.612482s ttfb=1.087443s total=9.879974s size=1032106 exit=0
+-- rep=2 ip=23.57.64.115 15:48:43
+ip=23.57.64.115 http=200 conn=0.201617s tls=0.608684s ttfb=1.092174s total=9.883748s size=1032106 exit=0
+
+########## throughput control ##########
+tuna http=206 bytes=20000001 speed=2780993B/s

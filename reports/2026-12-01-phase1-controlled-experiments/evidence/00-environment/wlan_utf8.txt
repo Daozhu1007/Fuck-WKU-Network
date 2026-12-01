@@ -1,0 +1,28 @@
+
+系统上有 1 个接口: 
+
+    名称                   : WLAN
+    说明            : Intel(R) Wi-Fi 6E AX211 160MHz
+    GUID                   : b8a78e36-428e-41f6-be21-98a70645ea50
+    物理地址       : {{MAC}}
+    界面类型         : 主要
+    状态                  : 已连接
+    SSID                   : WKU-VPN
+    AP BSSID               : {{AP_BSSID}}
+    波段                   : 5 GHz
+    通道                : 36
+    Connected Akm-cipher ： [ akm = 00-0f-ac：02， cipher = 00-0f-ac：04 ]
+    网络类型               : 结构
+    无线电类型             : 802.11ac
+    身份验证               : WPA2 - 个人
+    密码                 : CCMP
+    连接模式        : 自动连接
+    接收速率(Mbps)         : 400
+    传输速率 (Mbps)        : 270
+    信号                   : 99%
+    Rssi                   : -25
+    配置文件               : WKU-VPN 
+已配置     QoS MSCS： 0
+    已配置 QoS 映射： 0
+    策略允许的 QoS 映射 ： 0
+

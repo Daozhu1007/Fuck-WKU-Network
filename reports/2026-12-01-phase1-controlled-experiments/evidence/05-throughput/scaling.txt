@@ -1,0 +1,42 @@
+########## captured 2026-12-01 15:38:04     ##########
+########## preflight HEAD ##########
+-- https://cdn.akamai.steamstatic.com/steam/apps/730/library_600x900.jpg
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: image/jpeg
+Content-Length: 38081
+Last-Modified: Wed, 27 Sep 2023 22:07:48 GMT
+ETag: "6514a7b4-94c1"
+Access-Control-Allow-Origin: *
+Accept-Ranges: bytes
+-- http://cachefly.cachefly.net/10mb.test
+HTTP/1.1 200 OK
+date: Tue, 01 Dec 2026 07:38:04 GMT
+content-type: application/octet-stream
+content-length: 10485760
+access-control-allow-origin: *
+cache-control: max-age=604800
+expires: Tue, 08 Dec 2026 07:38:04 GMT
+x-cfhash: "f1c9645dbc14efddc7d8a322685f26eb"
+
+########## Akamai asset x6, concurrency 1 / 2 / 4 ##########
+  stream 1: 228486 B
+akamai_steamstatic C=1 bytes=228486 wall=3.13s aggregate=72999B/s
+  stream 1: 228486 B
+  stream 2: 228486 B
+akamai_steamstatic C=2 bytes=456972 wall=4.93s aggregate=92692B/s
+  stream 1: 228486 B
+  stream 2: 228486 B
+  stream 3: 228486 B
+  stream 4: 228486 B
+akamai_steamstatic C=4 bytes=913944 wall=9.12s aggregate=100213B/s
+
+########## Cachefly control (3 x 4 MB/stream), concurrency 1 / 4 ##########
+  stream 1: 12000000 B
+cachefly C=1 bytes=12000000 wall=10.32s aggregate=1162791B/s
+  stream 1: 12000000 B
+  stream 2: 12000000 B
+  stream 3: 12000000 B
+  stream 4: 12000000 B
+cachefly C=4 bytes=48000000 wall=39.64s aggregate=1210898B/s
+
