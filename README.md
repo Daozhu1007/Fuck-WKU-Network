@@ -2,7 +2,7 @@
 
 本项目关注 WKU 校园网的限速、连接不稳定和频繁断网，优先验证可以实际改善使用体验的方案。
 
-当前优先验证 **FWN-01 Steam 下载提速**。Phase 3 Network Observatory 暂停，Phase 0 至 Phase 2.1 保留为后续实测的对照资料。
+当前优先验证 **FWN-01.1 Steam 下载提速方案**。Phase 3 Network Observatory 暂停，Phase 0 至 Phase 2.1 保留为后续实测的对照资料。
 
 ## 专项调查
 
@@ -12,6 +12,7 @@
 | 2026-12-01 | 跨网络、跨设备与 NDIS 对照 | 已完成审查修订、Steam 参数核查和固定目标探针。现场配对待条件齐备 | [Phase 2 报告与步骤](reports/2026-12-01-phase2-ab/report.md) |
 | 2026-12-01 | 自然恢复现场 | 商店使用了新对端，旧节点仍超时。静态图片可达，视频待核实，游戏下载日志已有内容传输 | [Phase 2.1 取证报告](reports/2026-12-01-phase2.1-spontaneous-recovery/report.md) |
 | 2026-12-02 | FWN-01 Steam 下载提速 | WKU-VPN 上三地实测约 231–239 KB/s，已恢复宁波 | [FWN-01 实测报告](reports/2026-12-02-fwn-01-steam-downloads/report.md) |
+| 2026-12-02 | FWN-01.1 下载提速方案研究 | 优先验证独立接入或 Steam 游戏内容中转，提速待实测 | [FWN-01.1 研究报告](reports/2026-12-02-fwn-01.1-solution-research/report.md) |
 
 完整索引见 [reports/INDEX.md](reports/INDEX.md)。
 

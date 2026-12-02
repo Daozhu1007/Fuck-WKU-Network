@@ -7,6 +7,7 @@
 | 2026-12-01 | Phase 2 跨网络、跨设备与 NDIS 对照 | 探针已准备，现场配对待执行 | [report.md](2026-12-01-phase2-ab/report.md) | [evidence/](2026-12-01-phase2-ab/evidence/) | [scripts/](2026-12-01-phase2-ab/scripts/) |
 | 2026-12-01 | Phase 2.1 自然恢复现场 | 已取证，商店部分恢复，视频仍待验证 | [report.md](2026-12-01-phase2.1-spontaneous-recovery/report.md) | [evidence/](2026-12-01-phase2.1-spontaneous-recovery/evidence/) | [复用 Phase 2 探针](2026-12-01-phase2-ab/scripts/s09_remote_probe.ps1) |
 | 2026-12-02 | FWN-01 Steam 下载提速 | 同一游戏对照实测完成，换区未达到有效提速 | [report.md](2026-12-02-fwn-01-steam-downloads/report.md) | [evidence/](2026-12-02-fwn-01-steam-downloads/evidence/) | [scripts/](2026-12-02-fwn-01-steam-downloads/scripts/) |
+| 2026-12-02 | FWN-01.1 下载提速方案研究 | 方案已筛选，候选路径待授权实测 | [report.md](2026-12-02-fwn-01.1-solution-research/report.md) | 复用 FWN-01 及 Phase 1 | — |
 
 ---
 
