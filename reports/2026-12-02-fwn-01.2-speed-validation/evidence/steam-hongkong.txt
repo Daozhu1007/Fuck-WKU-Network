@@ -1,0 +1,41 @@
+[2026-12-02 22:19:20] AppID 960170 update canceled : Disabled (Suspended)
+[2026-12-02 22:19:20] AppID 960170 App update changed : Running Update,Downloading,Staging,Stopping,
+[2026-12-02 22:19:20] AppID 960170 App update changed : Running Update,Stopping,
+[2026-12-02 22:19:20] AppID 960170 App update changed : None
+[2026-12-02 22:19:21] HTTP (CDN,30) - dl.steam.clngaa.com (106.42.232.104:80 / 106.42.232.104:80, host: dl.steam.clngaa.com): Closing connection
+[2026-12-02 22:19:21] HTTP (CDN,29) - st.dl.eccdnx.com (171.105.185.68:80 / 171.105.185.68:80, host: st.dl.eccdnx.com): Closing connection
+[2026-12-02 22:19:27] AppID 960170 state changed : Update Required,Fully Installed,Update Queued,Update Started,
+[2026-12-02 22:19:27] AppID 960170 state changed : Update Required,Fully Installed,Update Queued,Update Running,Update Started,
+[2026-12-02 22:19:27] AppID 960170 App update changed : Running Update,
+[2026-12-02 22:19:27] AppID 960170 App update changed : Running Update,Reconfiguring,
+[2026-12-02 22:19:28] Got 13 download sources and 0 caching proxies via ContentServerDirectoryService::BYieldingGetServersForSteamPipe (CellID 33 / Launcher 0)
+[2026-12-02 22:19:28] Created download interface of type 'CDN' (2) to host st.dl.eccdnx.com (st.dl.eccdnx.com)
+[2026-12-02 22:19:28] Created download interface of type 'CDN' (2) to host xz.pphimalayanrt.com (xz.pphimalayanrt.com)
+[2026-12-02 22:19:28] Created download interface of type 'SteamCache' (7) to host cache11-tyo3.steamcontent.com (cache11-tyo3.steamcontent.com)
+[2026-12-02 22:19:28] Created download interface of type 'SteamCache' (7) to host cache8-tyo3.steamcontent.com (cache8-tyo3.steamcontent.com)
+[2026-12-02 22:19:28] Created download interface of type 'SteamCache' (7) to host cache9-tyo3.steamcontent.com (cache9-tyo3.steamcontent.com)
+[2026-12-02 22:19:28] Created download interface of type 'SteamCache' (7) to host cache3-tyo3.steamcontent.com (cache3-tyo3.steamcontent.com)
+[2026-12-02 22:19:28] Created download interface of type 'SteamCache' (7) to host cache4-tyo3.steamcontent.com (cache4-tyo3.steamcontent.com)
+[2026-12-02 22:19:28] Created download interface of type 'SteamCache' (7) to host cache2-tyo3.steamcontent.com (cache2-tyo3.steamcontent.com)
+[2026-12-02 22:20:41] Current download rate: 1.881 Mbps
+[2026-12-02 22:21:28] AppID 960170 App update changed : Running Update,
+[2026-12-02 22:21:28] AppID 960170 App update changed : Running Update,Preallocating,
+[2026-12-02 22:21:28] AppID 960170 App update changed : Running Update,
+[2026-12-02 22:21:28] AppID 960170 update started : download 2707872576/15672752048
+[2026-12-02 22:21:28] AppID 960170 App update changed : Running Update,Downloading,Staging,
+[2026-12-02 22:21:42] Current download rate: 1.855 Mbps
+[2026-12-02 22:21:51] HTTP (CDN,33) - xz.pphimalayanrt.com (113.215.241.209:80 / 113.215.241.209:80, host: xz.pphimalayanrt.com): Closing connection
+[2026-12-02 22:21:51] stats: (CDN, 33) xz.pphimalayanrt.com: 0 Bytes, 0 sec (0.00 Mbps)
+[2026-12-02 22:21:51] Created download interface of type 'CDN' (2) to host dl.steam.clngaa.com (dl.steam.clngaa.com)
+[2026-12-02 22:22:43] Current download rate: 1.949 Mbps
+[2026-12-02 22:23:44] Current download rate: 1.937 Mbps
+[2026-12-02 22:24:29] Got 13 download sources and 0 caching proxies via ContentServerDirectoryService::BYieldingGetServersForSteamPipe (CellID 33 / Launcher 0)
+[2026-12-02 22:24:44] Current download rate: 1.818 Mbps
+[2026-12-02 22:25:45] Current download rate: 1.814 Mbps
+[2026-12-02 22:26:46] Current download rate: 1.917 Mbps
+[2026-12-02 22:26:50] AppID 960170 update canceled : Disabled (Suspended)
+[2026-12-02 22:26:50] AppID 960170 App update changed : Running Update,Downloading,Staging,Stopping,
+[2026-12-02 22:26:50] AppID 960170 App update changed : Running Update,Stopping,
+[2026-12-02 22:26:50] AppID 960170 App update changed : None
+[2026-12-02 22:26:51] HTTP (CDN,30) - dl.steam.clngaa.com (219.152.87.117:80 / 219.152.87.117:80, host: dl.steam.clngaa.com): Closing connection
+[2026-12-02 22:26:51] HTTP (CDN,29) - st.dl.eccdnx.com (171.105.185.65:80 / 171.105.185.65:80, host: st.dl.eccdnx.com): Closing connection

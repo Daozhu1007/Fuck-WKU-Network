@@ -1,0 +1,12 @@
+{
+  "checked_at_beijing": "2026-12-02T22:34:49.3571062+08:00",
+  "wku_vpn_connected": true,
+  "wlan_event_log_enabled": true,
+  "wlan_disconnect_event_8003_since_2200": 0,
+  "wlan_default_ipv4_route_present": true,
+  "wininet_proxy_enabled": false,
+  "winhttp_direct": true,
+  "steam_cell_id_restored": 199,
+  "isolated_mihomo_processes_remaining": 0,
+  "desired_process_only_steam_proxy_test": "not run, launch blocked by policy"
+}

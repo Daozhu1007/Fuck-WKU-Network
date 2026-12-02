@@ -1,0 +1,1 @@
+{"time_beijing": "2026-12-02T22:14:05+08:00", "path": "direct", "cdn": "akamai", "windows": [10, 10, 10, 10, 10], "connections": 12, "warmup_s": 10, "measured_s": 50, "bytes": 0, "window_bytes": [0, 0, 0, 0, 0], "MB_s": 0.0, "window_MB_s": [0.0, 0.0, 0.0, 0.0, 0.0], "completed": {"ConnectTimeout": 9, "timeout": 45}}

@@ -1,0 +1,22 @@
+[2026-12-02 21:55:37] Current download rate: 1.894 Mbps
+[2026-12-02 21:55:38] stats: (CDN, 29) st.dl.eccdnx.com: 40859616 Bytes, 329 sec (0.99 Mbps)
+[2026-12-02 21:55:38] stats: (Invalid, 0) : 78526640 Bytes, 330 sec (1.90 Mbps)
+[2026-12-02 21:55:38] stats: (CDN, 30) dl.steam.clngaa.com: 37667024 Bytes, 325 sec (0.93 Mbps)
+[2026-12-02 21:56:38] Current download rate: 1.906 Mbps
+[2026-12-02 21:57:39] Current download rate: 1.885 Mbps
+[2026-12-02 21:58:22] Got 3 download sources and 0 caching proxies via ContentServerDirectoryService::BYieldingGetServersForSteamPipe (CellID 199 / Launcher 0)
+[2026-12-02 21:58:40] Current download rate: 1.854 Mbps
+[2026-12-02 21:59:41] Current download rate: 1.933 Mbps
+[2026-12-02 22:00:41] Current download rate: 1.918 Mbps
+[2026-12-02 22:00:48] stats: (CDN, 29) st.dl.eccdnx.com: 36895792 Bytes, 310 sec (0.95 Mbps)
+[2026-12-02 22:00:48] stats: (Invalid, 0) : 73016832 Bytes, 311 sec (1.88 Mbps)
+[2026-12-02 22:00:48] stats: (CDN, 30) dl.steam.clngaa.com: 36121040 Bytes, 313 sec (0.92 Mbps)
+[2026-12-02 22:01:42] Current download rate: 1.815 Mbps
+[2026-12-02 22:02:43] Current download rate: 1.889 Mbps
+[2026-12-02 22:03:44] Current download rate: 1.865 Mbps
+[2026-12-02 22:03:52] Got 3 download sources and 0 caching proxies via ContentServerDirectoryService::BYieldingGetServersForSteamPipe (CellID 199 / Launcher 0)
+[2026-12-02 22:04:45] Current download rate: 1.905 Mbps
+[2026-12-02 22:05:46] Current download rate: 1.970 Mbps
+[2026-12-02 22:05:55] stats: (CDN, 29) st.dl.eccdnx.com: 39410640 Bytes, 300 sec (1.05 Mbps)
+[2026-12-02 22:05:55] stats: (Invalid, 0) : 69901264 Bytes, 301 sec (1.86 Mbps)
+[2026-12-02 22:05:55] stats: (CDN, 30) dl.steam.clngaa.com: 30490624 Bytes, 302 sec (0.81 Mbps)
