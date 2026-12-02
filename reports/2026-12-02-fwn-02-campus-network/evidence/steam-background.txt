@@ -1,0 +1,31 @@
+[2026-12-02 22:29:56] AppID 960170 update started : download 2764927760/15672752048
+[2026-12-02 22:29:56] AppID 960170 App update changed : Running Update,Downloading,Staging,
+[2026-12-02 22:30:10] Current download rate: 1.924 Mbps
+[2026-12-02 22:31:11] Current download rate: 1.841 Mbps
+[2026-12-02 22:32:12] Current download rate: 1.760 Mbps
+[2026-12-02 22:33:13] Current download rate: 1.657 Mbps
+[2026-12-02 22:34:14] Current download rate: 1.879 Mbps
+[2026-12-02 22:35:15] Current download rate: 1.731 Mbps
+[2026-12-02 22:36:16] Current download rate: 1.904 Mbps
+[2026-12-02 22:37:17] Current download rate: 1.772 Mbps
+[2026-12-02 22:38:18] Current download rate: 1.979 Mbps
+[2026-12-02 22:39:18] Current download rate: 1.807 Mbps
+[2026-12-02 22:40:19] Current download rate: 1.810 Mbps
+[2026-12-02 22:41:20] Current download rate: 1.876 Mbps
+[2026-12-02 22:42:21] Current download rate: 1.957 Mbps
+[2026-12-02 22:43:22] Current download rate: 1.967 Mbps
+[2026-12-02 22:44:23] Current download rate: 1.977 Mbps
+[2026-12-02 22:45:24] Current download rate: 1.833 Mbps
+[2026-12-02 22:46:24] Current download rate: 1.905 Mbps
+[2026-12-02 22:47:25] Current download rate: 1.863 Mbps
+[2026-12-02 22:48:26] Current download rate: 1.909 Mbps
+[2026-12-02 22:49:27] Current download rate: 2.198 Mbps
+[2026-12-02 22:50:28] Current download rate: 1.701 Mbps
+[2026-12-02 22:51:29] Current download rate: 1.877 Mbps
+[2026-12-02 22:52:30] Current download rate: 1.858 Mbps
+[2026-12-02 22:53:31] Current download rate: 1.911 Mbps
+[2026-12-02 22:54:31] Current download rate: 1.881 Mbps
+[2026-12-02 22:55:32] Current download rate: 1.932 Mbps
+[2026-12-02 22:56:33] Current download rate: 1.966 Mbps
+[2026-12-02 22:57:34] Current download rate: 1.830 Mbps
+[2026-12-02 22:58:34] Current download rate: 1.893 Mbps

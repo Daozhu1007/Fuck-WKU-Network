@@ -1,0 +1,234 @@
+{
+  "since": "2026-11-25T22:59:13.2759323+08:00",
+  "until": "2026-12-02T22:59:13.2759323+08:00",
+  "channel_coverage": [
+    {
+      "enabled": true,
+      "log": "Microsoft-Windows-WLAN-AutoConfig/Operational",
+      "oldest": "2026-11-17T04:08:31.6208811+08:00"
+    },
+    {
+      "enabled": true,
+      "log": "Microsoft-Windows-NCSI/Operational",
+      "oldest": "2025-11-10T19:40:59.6887523+08:00"
+    },
+    {
+      "enabled": true,
+      "log": "Microsoft-Windows-Dhcp-Client/Admin",
+      "oldest": "2026-10-11T01:54:39.1538617+08:00"
+    },
+    {
+      "enabled": true,
+      "log": "System",
+      "oldest": "2026-09-23T19:08:18.5359151+08:00"
+    },
+    {
+      "enabled": false,
+      "log": "Microsoft-Windows-Dhcp-Client/Operational",
+      "oldest": null
+    },
+    {
+      "enabled": false,
+      "log": "Microsoft-Windows-DNS-Client/Operational",
+      "oldest": null
+    },
+    {
+      "enabled": false,
+      "log": "Microsoft-Windows-NDIS/Operational",
+      "oldest": null
+    }
+  ],
+  "wku_vpn_event_counts": [
+    {
+      "count": 212,
+      "id": 11004
+    },
+    {
+      "count": 212,
+      "id": 11005
+    },
+    {
+      "count": 212,
+      "id": 11010
+    },
+    {
+      "count": 12,
+      "id": 8000
+    },
+    {
+      "count": 12,
+      "id": 8001
+    },
+    {
+      "count": 1,
+      "id": 8003
+    }
+  ],
+  "switches": [
+    {
+      "time": "2026-12-02T02:36:22.4357171+08:00",
+      "reason": "3",
+      "id": 8003,
+      "wlan": "WKU-VPN"
+    },
+    {
+      "time": "2026-12-02T02:39:27.5140345+08:00",
+      "reason": "3",
+      "id": 8003,
+      "wlan": "other"
+    }
+  ],
+  "security_11004": 212,
+  "security_gaps_comparable": 211,
+  "security_gaps_1797_to_1803_s": 143,
+  "security_with_11010_and_11005_within_2s": 199,
+  "security_with_both_dhcp_hints_within_2s": 200,
+  "security_near_wku_vpn_8003": 1,
+  "security_near_wlan_ncsi_reset": 12,
+  "half_hour_security_near_wku_vpn_8003": 0,
+  "half_hour_security_near_wlan_ncsi_reset": 0,
+  "security_examples": [
+    {
+      "time_11004": "2026-12-02T22:22:20.5036873+08:00",
+      "time_11010": "2026-12-02T22:22:20.6493293+08:00",
+      "time_11005": "2026-12-02T22:22:20.6785183+08:00",
+      "dhcp_ids": [
+        50065,
+        50067
+      ],
+      "previous_11004_gap_s": 463.9202664,
+      "disconnect_nearby": false,
+      "ncsi_reset_nearby": false
+    },
+    {
+      "time_11004": "2026-12-02T22:52:20.8723439+08:00",
+      "time_11010": "2026-12-02T22:52:21.0199957+08:00",
+      "time_11005": "2026-12-02T22:52:21.0522647+08:00",
+      "dhcp_ids": [
+        50065,
+        50067
+      ],
+      "previous_11004_gap_s": 1800.3686566,
+      "disconnect_nearby": false,
+      "ncsi_reset_nearby": false
+    },
+    {
+      "time_11004": "2026-12-02T22:55:21.1339556+08:00",
+      "time_11010": "2026-12-02T22:55:21.1711628+08:00",
+      "time_11005": "2026-12-02T22:55:21.1906532+08:00",
+      "dhcp_ids": [
+        50065,
+        50067
+      ],
+      "previous_11004_gap_s": 180.2616117,
+      "disconnect_nearby": false,
+      "ncsi_reset_nearby": false
+    }
+  ],
+  "wlan_ncsi_drops": [
+    {
+      "nearby_wlan_switch_8003": null,
+      "reason": "14",
+      "after": "0",
+      "time": "2026-11-26T08:54:06.2187166+08:00",
+      "nearby_kernel_shutdown_13": "2026-11-26T08:54:14.1588383+08:00",
+      "before": "2"
+    },
+    {
+      "nearby_wlan_switch_8003": null,
+      "reason": "14",
+      "after": "0",
+      "time": "2026-11-26T12:47:32.0152170+08:00",
+      "nearby_kernel_shutdown_13": "2026-11-26T12:47:39.2705705+08:00",
+      "before": "2"
+    },
+    {
+      "nearby_wlan_switch_8003": null,
+      "reason": "14",
+      "after": "0",
+      "time": "2026-11-26T14:15:08.5565013+08:00",
+      "nearby_kernel_shutdown_13": "2026-11-26T14:15:16.1049932+08:00",
+      "before": "2"
+    },
+    {
+      "nearby_wlan_switch_8003": null,
+      "reason": "14",
+      "after": "0",
+      "time": "2026-11-27T12:49:16.1954902+08:00",
+      "nearby_kernel_shutdown_13": "2026-11-27T12:49:23.1792193+08:00",
+      "before": "2"
+    },
+    {
+      "nearby_wlan_switch_8003": null,
+      "reason": "14",
+      "after": "0",
+      "time": "2026-11-27T14:52:41.8588226+08:00",
+      "nearby_kernel_shutdown_13": "2026-11-27T14:52:48.9321436+08:00",
+      "before": "2"
+    },
+    {
+      "nearby_wlan_switch_8003": null,
+      "reason": "14",
+      "after": "0",
+      "time": "2026-11-28T20:26:34.1722464+08:00",
+      "nearby_kernel_shutdown_13": "2026-11-28T20:26:42.2400111+08:00",
+      "before": "2"
+    },
+    {
+      "nearby_wlan_switch_8003": null,
+      "reason": "14",
+      "after": "0",
+      "time": "2026-11-30T21:18:23.2298369+08:00",
+      "nearby_kernel_shutdown_13": "2026-11-30T21:18:30.1370855+08:00",
+      "before": "2"
+    },
+    {
+      "nearby_wlan_switch_8003": null,
+      "reason": "14",
+      "after": "0",
+      "time": "2026-12-01T12:52:46.2966488+08:00",
+      "nearby_kernel_shutdown_13": "2026-12-01T12:52:52.6807975+08:00",
+      "before": "2"
+    },
+    {
+      "nearby_wlan_switch_8003": null,
+      "reason": "14",
+      "after": "0",
+      "time": "2026-12-01T14:47:25.2161825+08:00",
+      "nearby_kernel_shutdown_13": "2026-12-01T14:47:32.0566064+08:00",
+      "before": "2"
+    },
+    {
+      "nearby_wlan_switch_8003": "2026-12-02T02:36:22.4357171+08:00",
+      "reason": "14",
+      "after": "0",
+      "time": "2026-12-02T02:36:22.2024170+08:00",
+      "nearby_kernel_shutdown_13": null,
+      "before": "2"
+    },
+    {
+      "nearby_wlan_switch_8003": "2026-12-02T02:39:27.5140345+08:00",
+      "reason": "14",
+      "after": "0",
+      "time": "2026-12-02T02:39:27.2526093+08:00",
+      "nearby_kernel_shutdown_13": null,
+      "before": "2"
+    },
+    {
+      "nearby_wlan_switch_8003": null,
+      "reason": "14",
+      "after": "0",
+      "time": "2026-12-02T05:29:57.7907232+08:00",
+      "nearby_kernel_shutdown_13": "2026-12-02T05:30:04.2066722+08:00",
+      "before": "2"
+    },
+    {
+      "nearby_wlan_switch_8003": null,
+      "reason": "14",
+      "after": "0",
+      "time": "2026-12-02T18:56:58.3894658+08:00",
+      "nearby_kernel_shutdown_13": "2026-12-02T18:57:06.2097868+08:00",
+      "before": "2"
+    }
+  ]
+}

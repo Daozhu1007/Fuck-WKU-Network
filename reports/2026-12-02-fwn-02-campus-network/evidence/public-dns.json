@@ -1,0 +1,43 @@
+{
+  "time": "2026-12-02T23:01:16.3106623+08:00",
+  "records": [
+    {
+      "host": "cdn.kernel.org",
+      "cname": [
+        "dualstack.k.shared.global.fastly.net"
+      ],
+      "ipv4": [
+        "151.101.1.176",
+        "151.101.193.176",
+        "151.101.129.176",
+        "151.101.65.176"
+      ]
+    },
+    {
+      "host": "mirrors.ustc.edu.cn",
+      "cname": [],
+      "ipv4": [
+        "218.104.71.170",
+        "202.38.95.110"
+      ]
+    },
+    {
+      "host": "unicom.mirrors.ustc.edu.cn",
+      "cname": [],
+      "ipv4": [
+        "218.104.71.170"
+      ]
+    },
+    {
+      "host": "download.nvidia.com",
+      "cname": [
+        "stls-download.nvidia.com.edgesuite.net",
+        "a351.d.akamai.net"
+      ],
+      "ipv4": [
+        "23.200.231.103",
+        "23.200.231.102"
+      ]
+    }
+  ]
+}
