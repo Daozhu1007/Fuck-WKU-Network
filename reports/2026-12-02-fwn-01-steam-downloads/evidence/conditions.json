@@ -1,0 +1,30 @@
+{
+  "timezone": "Asia/Shanghai",
+  "start": "2026-12-02T20:25:25+08:00",
+  "end": "2026-12-02T20:39:37+08:00",
+  "preflight_at": "2026-12-02T20:24:12+08:00",
+  "preflight_wku_vpn": true,
+  "preflight_wininet_proxy": false,
+  "preflight_pac_configured": false,
+  "preflight_winhttp_direct": true,
+  "last_wku_vpn": true,
+  "last_wininet_proxy": false,
+  "last_pac_configured": false,
+  "last_winhttp_direct": true,
+  "last_mihomo_running": false,
+  "all_ipv4_default_routes_on_wlan": true,
+  "wlan_operational_log_enabled": true,
+  "wlan_event_counts": {
+    "8000": 0,
+    "8001": 0,
+    "8002": 0,
+    "8003": 0
+  },
+  "steam_download_limit": "off (Downloads settings)",
+  "region_sequence": [
+    "China - Ningbo",
+    "China - Shanghai",
+    "China - Nanjing",
+    "China - Ningbo"
+  ]
+}

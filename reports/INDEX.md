@@ -6,6 +6,7 @@
 | 2026-12-01 | Phase 1 受控实验 | 已完成，结论按审查修订 | [report.md](2026-12-01-phase1-controlled-experiments/report.md) · [勘误](2026-12-01-phase1-controlled-experiments/ERRATUM-phase0.md) | [evidence/](2026-12-01-phase1-controlled-experiments/evidence/) | [scripts/](2026-12-01-phase1-controlled-experiments/scripts/) |
 | 2026-12-01 | Phase 2 跨网络、跨设备与 NDIS 对照 | 探针已准备，现场配对待执行 | [report.md](2026-12-01-phase2-ab/report.md) | [evidence/](2026-12-01-phase2-ab/evidence/) | [scripts/](2026-12-01-phase2-ab/scripts/) |
 | 2026-12-01 | Phase 2.1 自然恢复现场 | 已取证，商店部分恢复，视频仍待验证 | [report.md](2026-12-01-phase2.1-spontaneous-recovery/report.md) | [evidence/](2026-12-01-phase2.1-spontaneous-recovery/evidence/) | [复用 Phase 2 探针](2026-12-01-phase2-ab/scripts/s09_remote_probe.ps1) |
+| 2026-12-02 | FWN-01 Steam 下载提速 | 同一游戏对照实测完成，换区未达到有效提速 | [report.md](2026-12-02-fwn-01-steam-downloads/report.md) | [evidence/](2026-12-02-fwn-01-steam-downloads/evidence/) | [scripts/](2026-12-02-fwn-01-steam-downloads/scripts/) |
 
 ---
 

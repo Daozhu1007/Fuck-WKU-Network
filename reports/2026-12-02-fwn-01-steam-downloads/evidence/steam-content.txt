@@ -1,0 +1,78 @@
+[2026-12-02 20:25:27] AppID 960170 state changed : Update Required,Fully Installed,Update Queued,Update Started,
+[2026-12-02 20:25:27] AppID 960170 state changed : Update Required,Fully Installed,Update Queued,Update Running,Update Started,
+[2026-12-02 20:25:27] AppID 960170 App update changed : Running Update,
+[2026-12-02 20:25:27] AppID 960170 App update changed : Running Update,Reconfiguring,
+[2026-12-02 20:25:28] Got 3 download sources and 0 caching proxies via ContentServerDirectoryService::BYieldingGetServersForSteamPipe (CellID 199 / Launcher 0)
+[2026-12-02 20:25:28] Created download interface of type 'CDN' (2) to host dl.steam.clngaa.com (dl.steam.clngaa.com)
+[2026-12-02 20:25:28] Created download interface of type 'CDN' (2) to host xz.pphimalayanrt.com (xz.pphimalayanrt.com)
+[2026-12-02 20:26:42] Current download rate: 1.887 Mbps
+[2026-12-02 20:27:28] AppID 960170 App update changed : Running Update,
+[2026-12-02 20:27:28] AppID 960170 App update changed : Running Update,Preallocating,
+[2026-12-02 20:27:28] AppID 960170 App update changed : Running Update,
+[2026-12-02 20:27:28] AppID 960170 update started : download 1237040400/15672752048
+[2026-12-02 20:27:28] AppID 960170 App update changed : Running Update,Downloading,Staging,
+[2026-12-02 20:27:43] Current download rate: 1.839 Mbps
+[2026-12-02 20:28:44] Current download rate: 1.859 Mbps
+[2026-12-02 20:28:48] AppID 960170 update canceled : Disabled (Suspended)
+[2026-12-02 20:28:48] AppID 960170 App update changed : Running Update,Downloading,Staging,Stopping,
+[2026-12-02 20:28:48] AppID 960170 App update changed : Running Update,Stopping,
+[2026-12-02 20:28:48] AppID 960170 App update changed : None
+[2026-12-02 20:28:48] HTTP (CDN,30) - dl.steam.clngaa.com (219.152.87.114:80 / 219.152.87.114:80, host: dl.steam.clngaa.com): Closing connection
+[2026-12-02 20:28:49] HTTP (CDN,33) - xz.pphimalayanrt.com (116.136.165.62:80 / 116.136.165.62:80, host: xz.pphimalayanrt.com): Closing connection
+[2026-12-02 20:28:53] AppID 960170 state changed : Update Required,Fully Installed,Update Queued,Update Started,
+[2026-12-02 20:28:53] AppID 960170 state changed : Update Required,Fully Installed,Update Queued,Update Running,Update Started,
+[2026-12-02 20:28:53] AppID 960170 App update changed : Running Update,
+[2026-12-02 20:28:53] AppID 960170 App update changed : Running Update,Reconfiguring,
+[2026-12-02 20:28:54] Got 3 download sources and 0 caching proxies via ContentServerDirectoryService::BYieldingGetServersForSteamPipe (CellID 47 / Launcher 0)
+[2026-12-02 20:28:54] Created download interface of type 'CDN' (2) to host xz.pphimalayanrt.com (xz.pphimalayanrt.com)
+[2026-12-02 20:28:54] Created download interface of type 'CDN' (2) to host dl.steam.clngaa.com (dl.steam.clngaa.com)
+[2026-12-02 20:30:07] Current download rate: 1.813 Mbps
+[2026-12-02 20:30:54] AppID 960170 App update changed : Running Update,
+[2026-12-02 20:30:54] AppID 960170 App update changed : Running Update,Preallocating,
+[2026-12-02 20:30:54] AppID 960170 App update changed : Running Update,
+[2026-12-02 20:30:54] AppID 960170 update started : download 1248383216/15672752048
+[2026-12-02 20:30:54] AppID 960170 App update changed : Running Update,Downloading,Staging,
+[2026-12-02 20:31:08] Current download rate: 1.836 Mbps
+[2026-12-02 20:32:09] Current download rate: 1.885 Mbps
+[2026-12-02 20:32:22] AppID 960170 update canceled : Disabled (Suspended)
+[2026-12-02 20:32:22] AppID 960170 App update changed : Running Update,Downloading,Staging,Stopping,
+[2026-12-02 20:32:22] AppID 960170 App update changed : Running Update,Stopping,
+[2026-12-02 20:32:22] AppID 960170 App update changed : None
+[2026-12-02 20:32:22] HTTP (CDN,33) - xz.pphimalayanrt.com (116.136.165.62:80 / 116.136.165.62:80, host: xz.pphimalayanrt.com): Closing connection
+[2026-12-02 20:32:23] HTTP (CDN,30) - dl.steam.clngaa.com (219.152.87.117:80 / 219.152.87.117:80, host: dl.steam.clngaa.com): Closing connection
+[2026-12-02 20:32:34] AppID 960170 state changed : Update Required,Fully Installed,Update Queued,Update Started,
+[2026-12-02 20:32:34] AppID 960170 state changed : Update Required,Fully Installed,Update Queued,Update Running,Update Started,
+[2026-12-02 20:32:34] AppID 960170 App update changed : Running Update,
+[2026-12-02 20:32:34] AppID 960170 App update changed : Running Update,Reconfiguring,
+[2026-12-02 20:32:34] Got 3 download sources and 0 caching proxies via ContentServerDirectoryService::BYieldingGetServersForSteamPipe (CellID 200 / Launcher 0)
+[2026-12-02 20:32:34] Created download interface of type 'CDN' (2) to host xz.pphimalayanrt.com (xz.pphimalayanrt.com)
+[2026-12-02 20:32:34] Created download interface of type 'CDN' (2) to host dl.steam.clngaa.com (dl.steam.clngaa.com)
+[2026-12-02 20:33:48] Current download rate: 1.889 Mbps
+[2026-12-02 20:34:35] AppID 960170 App update changed : Running Update,
+[2026-12-02 20:34:35] AppID 960170 App update changed : Running Update,Preallocating,
+[2026-12-02 20:34:35] AppID 960170 App update changed : Running Update,
+[2026-12-02 20:34:35] AppID 960170 update started : download 1260138928/15672752048
+[2026-12-02 20:34:35] AppID 960170 App update changed : Running Update,Downloading,Staging,
+[2026-12-02 20:34:49] Current download rate: 1.869 Mbps
+[2026-12-02 20:35:50] Current download rate: 1.948 Mbps
+[2026-12-02 20:36:05] AppID 960170 update canceled : Disabled (Suspended)
+[2026-12-02 20:36:05] AppID 960170 App update changed : Running Update,Downloading,Staging,Stopping,
+[2026-12-02 20:36:05] AppID 960170 App update changed : Running Update,Stopping,
+[2026-12-02 20:36:05] AppID 960170 App update changed : None
+[2026-12-02 20:36:05] HTTP (CDN,33) - xz.pphimalayanrt.com (1.189.232.60:80 / 1.189.232.60:80, host: xz.pphimalayanrt.com): Closing connection
+[2026-12-02 20:36:06] HTTP (CDN,30) - dl.steam.clngaa.com (219.152.87.117:80 / 219.152.87.117:80, host: dl.steam.clngaa.com): Closing connection
+[2026-12-02 20:36:16] AppID 960170 state changed : Update Required,Fully Installed,Update Queued,Update Started,
+[2026-12-02 20:36:16] AppID 960170 state changed : Update Required,Fully Installed,Update Queued,Update Running,Update Started,
+[2026-12-02 20:36:16] AppID 960170 App update changed : Running Update,
+[2026-12-02 20:36:16] AppID 960170 App update changed : Running Update,Reconfiguring,
+[2026-12-02 20:36:17] Got 3 download sources and 0 caching proxies via ContentServerDirectoryService::BYieldingGetServersForSteamPipe (CellID 199 / Launcher 0)
+[2026-12-02 20:36:17] Created download interface of type 'CDN' (2) to host st.dl.eccdnx.com (st.dl.eccdnx.com)
+[2026-12-02 20:36:17] Created download interface of type 'CDN' (2) to host dl.steam.clngaa.com (dl.steam.clngaa.com)
+[2026-12-02 20:37:31] Current download rate: 1.872 Mbps
+[2026-12-02 20:38:17] AppID 960170 App update changed : Running Update,
+[2026-12-02 20:38:17] AppID 960170 App update changed : Running Update,Preallocating,
+[2026-12-02 20:38:17] AppID 960170 App update changed : Running Update,
+[2026-12-02 20:38:17] AppID 960170 update started : download 1276306432/15672752048
+[2026-12-02 20:38:17] AppID 960170 App update changed : Running Update,Downloading,Staging,
+[2026-12-02 20:38:32] Current download rate: 1.871 Mbps
+[2026-12-02 20:39:32] Current download rate: 1.881 Mbps

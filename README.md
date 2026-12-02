@@ -1,8 +1,8 @@
 # Fuck-WKU-Network
 
-WKU 校园网路径质量的公开诊断归档。
+本项目关注 WKU 校园网的限速、连接不稳定和频繁断网，优先验证可以实际改善使用体验的方案。
 
-方法固定为：**只读采集 → 客户端探针 → 对照实验 → 证据归档**。每条结论都能在 `evidence/` 找到对应的原始输出，每个探针都能在 `scripts/` 找到可复现脚本。
+当前优先验证 **FWN-01 Steam 下载提速**。Phase 3 Network Observatory 暂停，Phase 0 至 Phase 2.1 保留为后续实测的对照资料。
 
 ## 专项调查
 
@@ -11,6 +11,7 @@ WKU 校园网路径质量的公开诊断归档。
 | 2026-12-01 | Steam 商店错误页、下载长时间 0% | `WKU-VPN` 上不同目标的建连和吞吐差异明显。故障机制、位置与本机过滤驱动的影响仍待对照 | [Phase 1 修订报告](reports/2026-12-01-phase1-controlled-experiments/report.md) |
 | 2026-12-01 | 跨网络、跨设备与 NDIS 对照 | 已完成审查修订、Steam 参数核查和固定目标探针。现场配对待条件齐备 | [Phase 2 报告与步骤](reports/2026-12-01-phase2-ab/report.md) |
 | 2026-12-01 | 自然恢复现场 | 商店使用了新对端，旧节点仍超时。静态图片可达，视频待核实，游戏下载日志已有内容传输 | [Phase 2.1 取证报告](reports/2026-12-01-phase2.1-spontaneous-recovery/report.md) |
+| 2026-12-02 | FWN-01 Steam 下载提速 | WKU-VPN 上三地实测约 231–239 KB/s，已恢复宁波 | [FWN-01 实测报告](reports/2026-12-02-fwn-01-steam-downloads/report.md) |
 
 完整索引见 [reports/INDEX.md](reports/INDEX.md)。
 
@@ -20,11 +21,11 @@ WKU 校园网路径质量的公开诊断归档。
 reports/
   INDEX.md                          # 调查索引
   <date>-<slug>/
-    report.md                       # 完整诊断报告
+    report.md                       # 实验结果与结论
     REDACTION.md                    # 脱敏记录（替换规则、逐文件统计、未上传说明）
     MANIFEST.sha256                 # 归档文件校验和
     evidence/                       # 脱敏后的原始证据
-    scripts/                        # 本轮使用的诊断与探针脚本
+    scripts/                        # 本轮使用的复现脚本
 ```
 
 ## 归档约定
