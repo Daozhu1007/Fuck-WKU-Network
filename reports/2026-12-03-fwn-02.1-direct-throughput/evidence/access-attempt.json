@@ -1,0 +1,11 @@
+{
+  "requested_at": "2026-12-03T19:32:59.6672712+08:00",
+  "request_exit": 1,
+  "request_status": [
+    "The network specified by profile \"WKU\" is not available to connect."
+  ],
+  "wku_with_default_route": false,
+  "restore_requested_at": "2026-12-03T19:33:11.9242943+08:00",
+  "wku_vpn_restored": true,
+  "restore_checked_at": "2026-12-03T19:33:14.0807169+08:00"
+}

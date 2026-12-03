@@ -1,0 +1,149 @@
+2026-12-03T19:30:12+08:00 WKU-VPN
+
+
+Tracing route to 151.101.65.176 over a maximum of 14 hops
+
+
+
+  1     3 ms     2 ms     2 ms  [NON_PUBLIC_1]
+
+  2     5 ms     *        *     [NON_PUBLIC_2]
+
+  3     4 ms     4 ms     4 ms  [NON_PUBLIC_3]
+
+  4     5 ms     5 ms     4 ms  [NON_PUBLIC_4]
+
+  5     7 ms     3 ms     5 ms  [NON_PUBLIC_5]
+
+  6   202 ms   201 ms     *     [NON_PUBLIC_6]
+
+  7   237 ms   210 ms     *     [NON_PUBLIC_7]
+
+  8   219 ms   243 ms     *     65.175.57.117
+
+  9   283 ms     *      332 ms  213.200.119.182
+
+ 10   306 ms     *      275 ms  208.116.214.126
+
+ 11   276 ms     *      213 ms  151.101.65.176
+
+
+
+Trace complete.
+
+
+
+
+Tracing route to 151.101.193.176 over a maximum of 14 hops
+
+
+
+  1     3 ms     2 ms     2 ms  [NON_PUBLIC_8]
+
+  2     3 ms     3 ms     *     [NON_PUBLIC_2]
+
+  3     4 ms     7 ms     2 ms  [NON_PUBLIC_3]
+
+  4     4 ms     3 ms     3 ms  [NON_PUBLIC_9]
+
+  5   237 ms     *      230 ms  131.125.11.1
+
+  6   231 ms   229 ms     *     131.125.11.254
+
+  7   233 ms   230 ms     *     38.99.222.77
+
+  8   231 ms   231 ms     *     154.24.30.161
+
+  9   232 ms   232 ms     *     38.142.55.130
+
+ 10   231 ms   231 ms     *     151.101.193.176
+
+ 11   231 ms   233 ms     *     151.101.193.176
+
+ 12   231 ms   231 ms     *     151.101.193.176
+
+ 13   231 ms   232 ms     *     151.101.193.176
+
+ 14   231 ms   233 ms     *     151.101.193.176
+
+
+
+Trace complete.
+
+
+
+
+Tracing route to 101.6.15.130 over a maximum of 14 hops
+
+
+
+  1     3 ms     2 ms     2 ms  [NON_PUBLIC_1]
+
+  2     5 ms     *        *     [NON_PUBLIC_2]
+
+  3     5 ms     4 ms     4 ms  [NON_PUBLIC_3]
+
+  4     8 ms     4 ms     6 ms  60.12.37.193
+
+  5     *        *        *     Request timed out.
+
+  6     *        *        *     Request timed out.
+
+  7     *        *        *     Request timed out.
+
+  8     *        *        *     Request timed out.
+
+  9     *        *        *     Request timed out.
+
+ 10     *       48 ms     *     219.158.34.34
+
+ 11     *        *        *     Request timed out.
+
+ 12     *        *        *     Request timed out.
+
+ 13   118 ms    47 ms    47 ms  202.112.38.142
+
+ 14    48 ms    48 ms    49 ms  118.229.4.74
+
+
+
+Trace complete.
+
+
+
+
+Tracing route to 23.55.51.69 over a maximum of 14 hops
+
+
+
+  1     2 ms     1 ms     2 ms  [NON_PUBLIC_1]
+
+  2     3 ms     3 ms     *     [NON_PUBLIC_2]
+
+  3     3 ms     2 ms     3 ms  [NON_PUBLIC_3]
+
+  4     5 ms     4 ms     4 ms  60.12.37.193
+
+  5     *        *        *     Request timed out.
+
+  6     *        *        *     Request timed out.
+
+  7     *        *        *     Request timed out.
+
+  8     *        *        *     Request timed out.
+
+  9     *        *        *     Request timed out.
+
+ 10     *       31 ms    32 ms  219.158.20.222
+
+ 11    34 ms    39 ms    33 ms  219.158.3.190
+
+ 12     *        *        *     Request timed out.
+
+ 13   119 ms   120 ms   119 ms  203.131.244.20
+
+ 14     *        *       60 ms  129.250.2.198
+
+
+
+Trace complete.

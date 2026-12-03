@@ -10,6 +10,7 @@
 | 2026-12-02 | FWN-01.1 下载提速方案研究 | 方案已筛选，候选路径待授权实测 | [report.md](2026-12-02-fwn-01.1-solution-research/report.md) | 复用 FWN-01 及 Phase 1 | — |
 | 2026-12-02 | FWN-01.2 下载提速验证 | DJMAX 内容链路达标，Steam 客户端分流复验待授权 | [report.md](2026-12-02-fwn-01.2-speed-validation/report.md) | [evidence/](2026-12-02-fwn-01.2-speed-validation/evidence/) | [scripts/](2026-12-02-fwn-01.2-speed-validation/scripts/) |
 | 2026-12-02 | FWN-02 校园网络机制 | 已完成多目标直连、同对象并发、出口与七天事件对照。校园与上游的瓶颈归属待确认 | [report.md](2026-12-02-fwn-02-campus-network/report.md) | [evidence/](2026-12-02-fwn-02-campus-network/evidence/) | [scripts/](2026-12-02-fwn-02-campus-network/scripts/) |
+| 2026-12-03 | FWN-02.1 直连限速与提速 | 实测跨目的路径的共享瓶颈、整文件选源和分时提速。设备配额与 Steam 分类待核对 | [report.md](2026-12-03-fwn-02.1-direct-throughput/report.md) | [evidence/](2026-12-03-fwn-02.1-direct-throughput/evidence/) | [scripts/](2026-12-03-fwn-02.1-direct-throughput/scripts/) |
 
 ---
 

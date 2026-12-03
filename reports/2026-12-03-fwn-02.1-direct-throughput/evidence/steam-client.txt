@@ -1,0 +1,39 @@
+[2026-12-03 18:55:15] Current download rate: 1.655 Mbps
+[2026-12-03 18:56:16] Current download rate: 1.766 Mbps
+[2026-12-03 18:57:17] Current download rate: 1.695 Mbps
+[2026-12-03 18:58:18] Current download rate: 2.331 Mbps
+[2026-12-03 18:59:19] Current download rate: 1.878 Mbps
+[2026-12-03 19:00:20] Current download rate: 1.819 Mbps
+[2026-12-03 19:00:48] stats: (CDN, 30) dl.steam.clngaa.com: 31951488 Bytes, 340 sec (0.75 Mbps). 140 Hits / 0 Misses (100 %, 100 % bytes), score 0.6713
+[2026-12-03 19:00:48] stats: (CDN, 29) st.dl.eccdnx.com: 46187552 Bytes, 330 sec (1.12 Mbps). 189 Hits / 1 Misses (99 %, 98 % bytes), score 0.6634
+[2026-12-03 19:01:21] Current download rate: 1.765 Mbps
+[2026-12-03 19:02:22] Current download rate: 1.735 Mbps
+[2026-12-03 19:03:23] Current download rate: 1.871 Mbps
+[2026-12-03 19:04:24] Current download rate: 2.008 Mbps
+[2026-12-03 19:05:24] Current download rate: 2.063 Mbps
+[2026-12-03 19:05:52] stats: (CDN, 30) dl.steam.clngaa.com: 37398528 Bytes, 309 sec (0.97 Mbps). 178 Hits / 0 Misses (100 %, 100 % bytes), score 0.6168
+[2026-12-03 19:05:52] stats: (CDN, 29) st.dl.eccdnx.com: 39792624 Bytes, 307 sec (1.04 Mbps). 230 Hits / 1 Misses (100 %, 98 % bytes), score 0.5841
+[2026-12-03 19:06:25] Current download rate: 1.812 Mbps
+[2026-12-03 19:07:26] Current download rate: 1.840 Mbps
+[2026-12-03 19:08:27] Current download rate: 1.922 Mbps
+[2026-12-03 19:09:28] Current download rate: 1.761 Mbps
+[2026-12-03 19:10:29] Current download rate: 1.756 Mbps
+[2026-12-03 19:11:23] stats: (CDN, 30) dl.steam.clngaa.com: 33583296 Bytes, 331 sec (0.81 Mbps). 212 Hits / 0 Misses (100 %, 100 % bytes), score 0.5481
+[2026-12-03 19:11:23] stats: (CDN, 29) st.dl.eccdnx.com: 42017504 Bytes, 335 sec (1.00 Mbps). 287 Hits / 1 Misses (100 %, 99 % bytes), score 0.6843
+[2026-12-03 19:11:29] Current download rate: 1.768 Mbps
+[2026-12-03 19:12:30] Current download rate: 2.984 Mbps
+[2026-12-03 19:13:31] Current download rate: 1.902 Mbps
+[2026-12-03 19:14:32] Current download rate: 1.904 Mbps
+[2026-12-03 19:15:33] Current download rate: 1.855 Mbps
+[2026-12-03 19:16:34] Current download rate: 2.125 Mbps
+[2026-12-03 19:16:53] stats: (CDN, 30) dl.steam.clngaa.com: 49048944 Bytes, 328 sec (1.20 Mbps). 280 Hits / 0 Misses (100 %, 100 % bytes), score 0.6929
+[2026-12-03 19:16:53] stats: (CDN, 29) st.dl.eccdnx.com: 57484384 Bytes, 336 sec (1.37 Mbps). 349 Hits / 1 Misses (100 %, 99 % bytes), score 0.6551
+[2026-12-03 19:17:35] Current download rate: 1.837 Mbps
+[2026-12-03 19:18:35] Current download rate: 1.886 Mbps
+[2026-12-03 19:19:36] Current download rate: 1.841 Mbps
+[2026-12-03 19:20:37] Current download rate: 1.865 Mbps
+[2026-12-03 19:21:38] Current download rate: 1.908 Mbps
+[2026-12-03 19:22:12] stats: (CDN, 30) dl.steam.clngaa.com: 26012512 Bytes, 320 sec (0.65 Mbps). 308 Hits / 0 Misses (100 %, 100 % bytes), score 0.7638
+[2026-12-03 19:22:12] stats: (CDN, 29) st.dl.eccdnx.com: 48123632 Bytes, 320 sec (1.20 Mbps). 399 Hits / 1 Misses (100 %, 99 % bytes), score 0.6160
+[2026-12-03 19:22:39] Current download rate: 1.819 Mbps
+[2026-12-03 19:23:39] Current download rate: 2.430 Mbps
